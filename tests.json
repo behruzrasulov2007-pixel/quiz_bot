@@ -1,0 +1,4952 @@
+[
+  {
+    "id": 1,
+    "question": "Zamonaviy stomatologiyaning asoschisi deb kim hisoblanadi?",
+    "options": [
+      "Pyer Foshar",
+      "Horas Uells",
+      "Vilgelm Rentgen",
+      "Uilyam Morton"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "question": "Ilmiy stomatologiyaga asos solgan Pyer Fosharning mumtoz asari qanday nomlanadi?",
+    "options": [
+      "«Tib qonunlari»",
+      "«Operativ stomatologiya»",
+      "«Tishlar anatomiyasi»",
+      "«Jarroh-dantist»"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 3,
+    "question": "Tish olishda og'riqsizlantirish uchun azot oksidini birinchi bo'lib qaysi olim qo'llagan?",
+    "options": [
+      "Grin Vardiman Blek",
+      "Horas Uells",
+      "Antoni van Levenguk",
+      "Pyer Foshar"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 4,
+    "question": "Stomatologiyada nurli tashxisga asos bo'lgan rentgen nurlarini kim kashf etgan?",
+    "options": [
+      "Uilyam Miller",
+      "Maykl Buonokore",
+      "Vilgelm Rentgen",
+      "Rafael Bouen"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 5,
+    "question": "Buxoro atrofida tug'ilgan qaysi qomusiy olim «Tib qonunlari» asarida tish kasalliklarini tasvirlagan?",
+    "options": [
+      "Muhammad al-Xorazmiy",
+      "Abu Rayhon Beruniy",
+      "Abu Ali ibn Sino",
+      "Mirzo Ulug'bek"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 6,
+    "question": "Stomatologiyaning qaysi bo'limi tish va tish qatorlari nuqsonlarini protezlar bilan tiklash bilan shug'ullanadi?",
+    "options": [
+      "Ortopedik stomatologiya",
+      "Terapevtik stomatologiya",
+      "Bolalar stomatologiyasi",
+      "Jarrohlik stomatologiyasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 7,
+    "question": "Stomatologiyaning qaysi bo'limi tish-jag' anomaliyalarini tashxislash va davolash bilan shug'ullanadi?",
+    "options": [
+      "Implantologiya",
+      "Parodontologiya",
+      "Ortodontiya",
+      "Endodontiya"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 8,
+    "question": "Stomatologik qabulda bemorning asosiy tibbiy hujjati qaysi hisoblanadi?",
+    "options": [
+      "Stomatologik bemorning tibbiy kartasi",
+      "Sterilizatsiyani hisobga olish jurnali",
+      "Retsept blanki",
+      "Vaqtincha mehnatga layoqatsizlik varaqasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 9,
+    "question": "Tibbiy deontologiya nimani o'rganadi?",
+    "options": [
+      "Asboblarni sterilizatsiya qilish usullarini",
+      "Plomba materiallarining xossalarini",
+      "Tish to'qimalarining tuzilishi va vazifalarini",
+      "Shifokorning kasbiy burchi va xulq-atvor me'yorlarini"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 10,
+    "question": "Har qanday tibbiy aralashuvdan oldin bemordan nima olinishi shart?",
+    "options": [
+      "Ish joyidan yozma tavsifnoma",
+      "Terapevtdan yo'llanma",
+      "Barcha tishlarning rentgenogrammasi",
+      "Ixtiyoriy xabardor qilingan rozilik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 11,
+    "question": "Og'iz bo'shlig'i qaysi ikki qismga bo'linadi?",
+    "options": [
+      "Og'iz dahlizi va asl og'iz bo'shlig'i",
+      "Burun-halqum va og'iz-halqum",
+      "Qattiq va yumshoq tanglay",
+      "Yuqori va pastki lab"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 12,
+    "question": "Inson organizmidagi eng qattiq to'qima qaysi?",
+    "options": [
+      "Alveola suyagi",
+      "Sement",
+      "Emal",
+      "Dentin"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 13,
+    "question": "Tish ildizining dentinini qaysi to'qima qoplaydi?",
+    "options": [
+      "Milk",
+      "Sement",
+      "Pulpa",
+      "Emal"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 14,
+    "question": "Ildiz sementi bilan alveola devori orasida joylashgan biriktiruvchi to'qima qanday nomlanadi?",
+    "options": [
+      "Periodont",
+      "Pulpa",
+      "Emal",
+      "Dentin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "question": "Tish bo'shlig'i va ildiz kanallarini qaysi to'qima to'ldiradi?",
+    "options": [
+      "Pulpa",
+      "Sement",
+      "Emal",
+      "Periodont"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 16,
+    "question": "FDI ikki raqamli tizimida birinchi raqam nimani bildiradi?",
+    "options": [
+      "Tish ildizlari sonini",
+      "Jag' kvadranti (segmenti)",
+      "Tishning tartib raqamini",
+      "Tishning chiqish yoshini"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 17,
+    "question": "FDI tizimida yuqori jag'ning o'ng tomondagi birinchi doimiy molyari qanday belgilanadi?",
+    "options": [
+      "16",
+      "36",
+      "46",
+      "26"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 18,
+    "question": "To'liq doimiy tishlovda nechta tish bo'ladi?",
+    "options": [
+      "20",
+      "28",
+      "32",
+      "24"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 19,
+    "question": "FDI tizimida sut tishlari kvadrantlari qaysi raqamlar bilan belgilanadi?",
+    "options": [
+      "1, 2, 3, 4",
+      "5, 6, 7, 8",
+      "0, 1, 2, 3",
+      "9, 10, 11, 12"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 20,
+    "question": "Okklyuziya deb nimaga aytiladi?",
+    "options": [
+      "Tishlarning alveoladagi qimirlashiga",
+      "Tishlar kesuvchi qirrasining yeyilishiga",
+      "Yuqori va pastki jag' tishlarining jipslashuviga",
+      "Doimiy tishlarning chiqishiga"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 21,
+    "question": "Qaysi mikroorganizm kariyesning asosiy qo'zg'atuvchisi hisoblanadi?",
+    "options": [
+      "Candida albicans",
+      "Escherichia coli",
+      "Streptococcus mutans",
+      "Staphylococcus aureus"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 22,
+    "question": "Emal demineralizatsiyasi pH ning qaysi qiymatida boshlanadi (kritik pH)?",
+    "options": [
+      "Taxminan 9,0",
+      "Taxminan 5,5",
+      "Taxminan 8,5",
+      "Taxminan 7,0"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 23,
+    "question": "Qaysi uglevod eng kariyesogen hisoblanadi?",
+    "options": [
+      "Sellyuloza",
+      "Sorbit",
+      "Saxaroza",
+      "Ksilit"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 24,
+    "question": "Tish yuzasidagi tuzilmali mikrob bioplyonkasi qanday nomlanadi?",
+    "options": [
+      "Tish karashi",
+      "Emal kutikulasi",
+      "Tish toshi",
+      "Pellikula"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 25,
+    "question": "So'lakning asosiy bufer tizimi qaysi?",
+    "options": [
+      "Gemoglobinli",
+      "Plazma oqsilli",
+      "Ammiakli",
+      "Bikarbonatli"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 26,
+    "question": "Stomatologiyada ergonomika nimani o'rganadi?",
+    "options": [
+      "Plomba materiallarining kimyoviy tarkibini",
+      "Mikroorganizmlarni zararsizlantirish usullarini",
+      "Mehnat sharoitlarini inson imkoniyatlariga moslashtirishni",
+      "Tish-jag' tizimining tuzilishi va vazifalarini"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 27,
+    "question": "Stomatologik asboblarni sterilizatsiya qilishning asosiy usuli qaysi?",
+    "options": [
+      "Spirt bilan artish",
+      "Bug'li (avtoklavlash)",
+      "Ultrabinafsha nurlantirish",
+      "Suvda qaynatish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 28,
+    "question": "Avtoklavda bug'li sterilizatsiyaning standart rejimida qanday harorat qo'llaniladi?",
+    "options": [
+      "134 °C",
+      "60 °C",
+      "90 °C",
+      "250 °C"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 29,
+    "question": "Aseptika nima?",
+    "options": [
+      "Infeksiyalangan yaradagi mikroblarni yo'q qilish",
+      "Mikroblarning yaraga tushishining oldini oluvchi choralar majmui",
+      "Yallig'lanishni antibiotiklar bilan davolash",
+      "Tish yuzasidan karashni olib tashlash"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 30,
+    "question": "Standart ehtiyot choralariga ko'ra har bir bemorga qanday qarash kerak?",
+    "options": [
+      "Faqat ma'lumotnoma bo'lsa infeksiyalangan deb",
+      "Potensial infeksiyalangan deb",
+      "Shubhasiz sog'lom deb",
+      "Faqat isitmasi bo'lsa xavfli deb"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 31,
+    "question": "Qo'l stomatologik asbobi qaysi asosiy qismlardan iborat?",
+    "options": [
+      "Kallak, turbina va shlang",
+      "Korpus, rotor va sanga",
+      "Dasta, bo'yin va ishchi qism",
+      "Kolba, filtr va uchlik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 32,
+    "question": "Tish olish qisqichlari stomatologik asboblarning qaysi guruhiga kiradi?",
+    "options": [
+      "Terapevtik",
+      "Ortopedik",
+      "Diagnostik",
+      "Jarrohlik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 33,
+    "question": "Qolip qoshiqlari asboblarning qaysi guruhiga kiradi?",
+    "options": [
+      "Jarrohlik",
+      "Ortopedik",
+      "Parodontologik",
+      "Endodontik"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 34,
+    "question": "Spolding tasnifiga ko'ra yumshoq to'qima yoki suyakka kiradigan asboblar qanday nomlanadi?",
+    "options": [
+      "Kritik",
+      "Yordamchi",
+      "Nokritik",
+      "Yarim kritik"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 35,
+    "question": "Borlar stomatologik asboblarning qaysi guruhiga kiradi?",
+    "options": [
+      "Qolip oluvchi",
+      "Qo'l kesuvchi",
+      "Diagnostik",
+      "Aylanuvchi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 36,
+    "question": "Ekskavator nima uchun mo'ljallangan?",
+    "options": [
+      "Parodontal cho'ntak chuqurligini o'lchash uchun",
+      "Plomba materialini zichlash uchun",
+      "Yumshagan kariyesli dentinni olib tashlash uchun",
+      "Ildiz kanalini kengaytirish uchun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 37,
+    "question": "Kovakdagi plomba materiali qaysi asbob bilan zichlanadi?",
+    "options": [
+      "Zond bilan",
+      "Shtopfer bilan",
+      "Pulpoekstraktor bilan",
+      "Ekskavator bilan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 38,
+    "question": "Pulpoekstraktor nima uchun qo'llaniladi?",
+    "options": [
+      "Plombani sayqallash uchun",
+      "Kariyes kovagini ochish uchun",
+      "Ildiz kanalini plombalash uchun",
+      "Ildiz kanalidan pulpani olib tashlash uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 39,
+    "question": "Tibbiyot oliygohlari bitiruvchilari kasbga kirishda qanday qasamyod qabul qiladi?",
+    "options": [
+      "Gippokrat qasamyodi (shifokor qasamyodi)",
+      "Jeneva konvensiyasi",
+      "FDI ustavi",
+      "JSST xartiyasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 40,
+    "question": "Shifokorning har bir bemorga ijtimoiy mavqeidan qat'i nazar hurmat bilan munosabatda bo'lishini anglatuvchi fazilati qanday ataladi?",
+    "options": [
+      "Rasmiyatchilik",
+      "Avtoritarlik",
+      "Befarqlik",
+      "Insonparvarlik (gumanizm)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 41,
+    "question": "Stomatologik jamoada og'iz bo'shlig'ining professional gigiyenasini o'tkazuvchi mutaxassis qanday ataladi?",
+    "options": [
+      "Stomatolog-gigiyenist",
+      "Tibbiy registrator",
+      "Tish texnigi",
+      "Rentgen laboranti"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 42,
+    "question": "Birinchi pedalli bormashina uchun patentni (1871) kim olgan?",
+    "options": [
+      "Xoras Uells",
+      "Pyer Foshar",
+      "Jeyms Morrison",
+      "Grin Vardiman Blek"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 43,
+    "question": "1905-yilda mahalliy og'riqsizlantirishga asos bo'lgan novokain (prokain)ni kim sintez qilgan?",
+    "options": [
+      "Uilyam Morton",
+      "Vilgelm Rentgen",
+      "Antoni van Levenguk",
+      "Alfred Eynxorn"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 44,
+    "question": "1840-yilda X. Xeyden bilan birga Baltimorda birinchi stomatologiya kollejini kim asos solgan?",
+    "options": [
+      "Rafael Bouen",
+      "Chapin Xarris",
+      "Maykl Buonokore",
+      "Pyer Foshar"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 45,
+    "question": "Stomatologiyaning qaysi bo'limi yuz-jag' sohasining kasalliklari, jarohatlari va o'smalarini jarrohlik yo'li bilan davolaydi?",
+    "options": [
+      "Yuz-jag' jarrohligi",
+      "Parodontologiya",
+      "Ortodontiya",
+      "Endodontiya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 46,
+    "question": "Stomatologiyaning qaysi yo'nalishi aholi orasida stomatologik kasalliklarning oldini olish bilan shug'ullanadi?",
+    "options": [
+      "Ortopedik stomatologiya",
+      "Implantologiya",
+      "Endodontiya",
+      "Profilaktik (kommunal) stomatologiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 47,
+    "question": "Stomatologiyaning qaysi yo'nalishi dental implantlarni o'rnatish bilan shug'ullanadi?",
+    "options": [
+      "Ortodontiya",
+      "Parodontologiya",
+      "Endodontiya",
+      "Dental implantologiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 48,
+    "question": "Eng yirik so'lak bezi qaysi?",
+    "options": [
+      "Til osti bezi",
+      "Jag' osti bezi",
+      "Quloq oldi bezi",
+      "Mayda tanglay bezlari"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 49,
+    "question": "Tilning qaysi so'rg'ichlari chegara egati oldida V shaklida joylashgan?",
+    "options": [
+      "Bargsimon so'rg'ichlar",
+      "Qo'ziqorinsimon so'rg'ichlar",
+      "Novsimon so'rg'ichlar",
+      "Ipsimon so'rg'ichlar"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 50,
+    "question": "Og'iz bo'shlig'ini halqum bilan tutashtiruvchi teshik qanday ataladi?",
+    "options": [
+      "Og'iz dahlizi",
+      "Ko'r teshik",
+      "Og'iz yorig'i",
+      "Bo'g'iz (zev)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 51,
+    "question": "Tish qanday anatomik qismlardan iborat?",
+    "options": [
+      "Emal, sement va periodont",
+      "Toj, pulpa va kanal",
+      "Milk, alveola va ildiz",
+      "Toj, bo'yin va ildiz"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 52,
+    "question": "Tishning asosiy massasini qaysi to'qima tashkil etadi?",
+    "options": [
+      "Emal",
+      "Dentin",
+      "Pulpa",
+      "Sement"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 53,
+    "question": "Ildiz uchidagi pulpaga qon tomirlari va nervlar kiradigan teshik qanday ataladi?",
+    "options": [
+      "Tish bo'yni",
+      "Furkatsiya",
+      "Apikal teshik",
+      "Kanal og'zi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 54,
+    "question": "To'liq doimiy tishlovda nechta premolyar bor?",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 55,
+    "question": "Kesuv tishlarning labga qaragan yuzasi qanday ataladi?",
+    "options": [
+      "Mezial yuza",
+      "Distal yuza",
+      "Vestibulyar (lab) yuza",
+      "Oral yuza"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 56,
+    "question": "Vaqtinchalik tishlovda qaysi tishlar guruhi bo'lmaydi?",
+    "options": [
+      "Kesuv tishlar",
+      "Molyarlar",
+      "Premolyarlar",
+      "Qoziq tishlar"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 57,
+    "question": "Katta yoshli odamda bir sutkada o'rtacha qancha so'lak ajraladi?",
+    "options": [
+      "Taxminan 0,5–1,5 l",
+      "5–6 l",
+      "3–4 l",
+      "50–100 ml"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 58,
+    "question": "So'lakning qaysi ionlari emal remineralizatsiyasida ishtirok etadi?",
+    "options": [
+      "Natriy va kaliy",
+      "Temir va mis",
+      "Xlor va magniy",
+      "Kalsiy va fosfat"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 59,
+    "question": "Tishlar orasida eng ko'p kontakt bo'lgan holatdagi tishlarning jipslashuvi qanday ataladi?",
+    "options": [
+      "Fiziologik tinchlik",
+      "Yon okklyuziya",
+      "Oldingi okklyuziya",
+      "Markaziy okklyuziya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 60,
+    "question": "Pastki kesuv tishlar yuqoridagilardan oldinda joylashgan tishlov qanday ataladi?",
+    "options": [
+      "Progeniya (mezial tishlov)",
+      "Prognatiya",
+      "Chuqur tishlov",
+      "Ortognatik tishlov"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 61,
+    "question": "Og'iz bo'shlig'ida past tezlikda ishlash uchun qanday uchlik ishlatiladi?",
+    "options": [
+      "Ultratovushli skeyler",
+      "Mikromotorli burchakli uchlik",
+      "Turbinali uchlik",
+      "Qum purkagich apparat"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 62,
+    "question": "Yuqori jag' tishlarini davolashda bemor odatda qanday holatda joylashtiriladi?",
+    "options": [
+      "Deyarli gorizontal, boshi orqaga tashlangan holda",
+      "Boshi oyoqlaridan pastda",
+      "Tik o'tirgan holda",
+      "Tik turgan holda"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 63,
+    "question": "Stomatologik qurilmani siqilgan havo bilan qaysi qurilma ta'minlaydi?",
+    "options": [
+      "Aspirator",
+      "Kompressor",
+      "Tupurgich",
+      "Yoritgich"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 64,
+    "question": "Tish qimirlashi qaysi asbob bilan aniqlanadi?",
+    "options": [
+      "Gladilka bilan",
+      "Ekskavator bilan",
+      "Shtopfer bilan",
+      "Pinset bilan"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 65,
+    "question": "Qaysi stomatologik ko'zgu tasvirni kattalashtirib ko'rsatadi?",
+    "options": [
+      "Tekis ko'zgu",
+      "Qavariq ko'zgu",
+      "Botiq ko'zgu",
+      "Xira ko'zgu"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 66,
+    "question": "Plomba materialini bo'shliqqa kiritish va yuzasini modellashtirish qaysi asbob bilan bajariladi?",
+    "options": [
+      "Gladilka bilan",
+      "Zond bilan",
+      "Pinset bilan",
+      "Ekskavator bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 67,
+    "question": "Ildiz kanallari og'izlari qaysi asbob bilan topiladi?",
+    "options": [
+      "Parodontal zond bilan",
+      "Gladilka bilan",
+      "Endodontik zond bilan",
+      "Shtopfer bilan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 68,
+    "question": "Jarrohlik stomatologiyasida yumshoq to'qimalar qaysi asbob bilan kesiladi?",
+    "options": [
+      "Elevator bilan",
+      "Skalpel bilan",
+      "Kyuretaj qoshig'i bilan",
+      "Shtopfer bilan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 69,
+    "question": "Tish texnigi va ortoped mum bilan qaysi asbob yordamida ishlaydi?",
+    "options": [
+      "Kyuretaj qoshig'i",
+      "Elevator",
+      "Ekskavator",
+      "Tish texnikasi shpateli (mum pichog'i)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 70,
+    "question": "Qo'lqop kiyishdan bevosita oldin nima qilish kerak?",
+    "options": [
+      "Qo'lqop ustidan himoya ko'zoynagi taqish",
+      "Hech narsa, qo'lqop darhol kiyiladi",
+      "Qo'llarga gigiyenik ishlov berish",
+      "Qo'lqopni spirt bilan artish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 71,
+    "question": "Ishlatilgan ignalar va boshqa bir martalik o'tkir asboblar qayerga solinadi?",
+    "options": [
+      "Oddiy axlat paketiga",
+      "O'tkir chiqindilar uchun teshilmaydigan konteynerga",
+      "Rakovinaga",
+      "Qadoqsiz avtoklavga"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 72,
+    "question": "Stomatologik uchliklar qanday usulda sterilizatsiya qilinadi?",
+    "options": [
+      "Ultrabinafsha lampa",
+      "Qaynatish",
+      "Spirt bilan artish",
+      "Avtoklavlash"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 73,
+    "question": "Stomatologik bemorning tibbiy kartasidagi yozuvlarni kim to'ldiradi va imzolaydi?",
+    "options": [
+      "Bemor",
+      "Davolovchi shifokor",
+      "Registrator",
+      "Assistent"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 74,
+    "question": "Xavotirdagi bemor bilan qanday muloqot qilish kerak?",
+    "options": [
+      "Qattiq va qisqa, savollarga javob bermay",
+      "Ehtimoliy og'riq haqida hazillashib",
+      "Chalg'itmaslik uchun umuman gapirmay",
+      "Xotirjam, davolash bosqichlarini tushunarli tushuntirib"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 75,
+    "question": "Tish karashi bakteriyalari uglevodlarni bijg'itganda qanday kislotalar hosil qiladi?",
+    "options": [
+      "Sulfat kislota",
+      "Xlorid kislota",
+      "Nitrat kislota",
+      "Organik kislotalar (avvalo sut kislotasi)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 76,
+    "question": "Stomatolog shifokorning asosiy vazifasi nimadan iborat?",
+    "options": [
+      "Tish texnik laboratoriyasida protezlar tayyorlash",
+      "Og'iz bo'shlig'i kasalliklarining oldini olish, tashxislash va davolash",
+      "Stomatologik bo'limda asboblarni sterilizatsiya qilish",
+      "Dorixonada og'iz gigiyenasi vositalarini sotish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 77,
+    "question": "Shifokor sirini nima tashkil etadi?",
+    "options": [
+      "Bemorning sog'lig'i va shifokorga murojaati haqidagi ma'lumotlar",
+      "Plomba materiallari narxi haqidagi ma'lumotlar",
+      "Hamshiralar malakasi haqidagi ma'lumotlar",
+      "Klinika ish jadvali haqidagi ma'lumotlar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 78,
+    "question": "Tibbiy etikaning asosiy tamoyili «Primum non nocere» qanday tarjima qilinadi?",
+    "options": [
+      "Davolama, oldini ol",
+      "Bilim — kuch",
+      "Avvalo — zarar yetkazma",
+      "Kasallikni davola, bemorni emas"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 79,
+    "question": "Jahon stomatologiya federatsiyasi qanday nomlanadi?",
+    "options": [
+      "ISO",
+      "ADA",
+      "WHO",
+      "FDI"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 80,
+    "question": "Stomatologik jamoaning qaysi a'zosi «to'rt qo'lda» ishlashda shifokorga kreslo yonida yordam beradi?",
+    "options": [
+      "Tish texnigi",
+      "Stomatolog assistenti",
+      "Klinika ma'muri",
+      "Sanitar"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 81,
+    "question": "Efir narkozini birinchi bo'lib ommaviy ravishda kim namoyish qilgan?",
+    "options": [
+      "Horas Uells",
+      "Uilyam Morton",
+      "Pyer Foshar",
+      "Rafael Bouen"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 82,
+    "question": "Hozirgacha qo'llanilayotgan kariyes kovaklari tasnifini kim taklif qilgan?",
+    "options": [
+      "Uilyam Morton",
+      "Maykl Buonokore",
+      "Antoni van Levenguk",
+      "Grin Vardiman Blek"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 83,
+    "question": "Emalni kislota bilan travlash usulini kim taklif qilgan?",
+    "options": [
+      "Vilgelm Rentgen",
+      "Grin Vardiman Blek",
+      "Horas Uells",
+      "Maykl Buonokore"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 84,
+    "question": "Qaysi o'quv yurti dunyodagi birinchi stomatologiya kolleji hisoblanadi?",
+    "options": [
+      "Parij qirollik tibbiyot akademiyasi",
+      "London qirollik jarrohlar kolleji",
+      "Vena universiteti tibbiyot fakulteti",
+      "Baltimor jarrohlik stomatologiyasi kolleji"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 85,
+    "question": "Tish karashidagi mikroorganizmlarni mikroskop ostida birinchi bo'lib kim ko'rgan?",
+    "options": [
+      "Uilyam Miller",
+      "Rafael Bouen",
+      "Antoni van Levenguk",
+      "Pyer Foshar"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 86,
+    "question": "Stomatologiyaning qaysi bo'limi parodont to'qimalari kasalliklarini o'rganadi?",
+    "options": [
+      "Endodontiya",
+      "Ortopediya",
+      "Ortodontiya",
+      "Parodontologiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 87,
+    "question": "Endodontiya nima bilan shug'ullanadi?",
+    "options": [
+      "Olinadigan protezlar tayyorlash bilan",
+      "Pulpa va ildiz kanallarini davolash bilan",
+      "Shilliq qavat kasalliklarini davolash bilan",
+      "Tishlar holatini to'g'rilash bilan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 88,
+    "question": "Tish olish stomatologiyaning qaysi bo'limiga kiradi?",
+    "options": [
+      "Jarrohlik stomatologiyasiga",
+      "Terapevtik stomatologiyaga",
+      "Ortopedik stomatologiyaga",
+      "Ortodontiyaga"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 89,
+    "question": "Stomatologiyaning qaysi bo'limi kariyesni plomba qo'yib davolash bilan shug'ullanadi?",
+    "options": [
+      "Ortodontiya",
+      "Terapevtik stomatologiya",
+      "Yuz-jag' jarrohligi",
+      "Jarrohlik stomatologiyasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 90,
+    "question": "Stomatologiyaning qaysi bo'limi bolalarga yordam ko'rsatadi?",
+    "options": [
+      "Ortopedik stomatologiya",
+      "Bolalar stomatologiyasi",
+      "Gerontostomatologiya",
+      "Implantologiya"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 91,
+    "question": "Yuqori lab yuganchasi qayerda joylashgan?",
+    "options": [
+      "Yuqori jag' og'iz dahlizining o'rta chizig'ida",
+      "Yumshoq tanglayda",
+      "Retromolyar uchburchak sohasida",
+      "Til ustida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 92,
+    "question": "Quloq oldi so'lak bezining chiqaruv yo'li qayerda ochiladi?",
+    "options": [
+      "Yuqori ikkinchi molyar qarshisidagi lunj shilliq qavatida",
+      "Til osti so'rg'ichida",
+      "Kesuvchi tishlar ortidagi qattiq tanglayda",
+      "Til uchida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 93,
+    "question": "Jag' osti so'lak bezining chiqaruv yo'li qayerda ochiladi?",
+    "options": [
+      "Lunj shilliq qavatida",
+      "Yumshoq tanglayda",
+      "Til osti so'rg'ichida",
+      "Kesuvchi tishlar yonidagi og'iz dahlizida"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 94,
+    "question": "Tilning qaysi so'rg'ichlarida ta'm kurtaklari bo'lmaydi?",
+    "options": [
+      "Novsimon",
+      "Bargsimon",
+      "Ipsimon",
+      "Qo'ziqorinsimon"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 95,
+    "question": "Qattiq tanglay qaysi suyak tuzilmalaridan hosil bo'ladi?",
+    "options": [
+      "Yuqori jag'ning tanglay o'simtalari va tanglay suyaklari plastinkalaridan",
+      "Pastki jag'ning alveolyar va toj o'simtalaridan",
+      "Chakka suyaklarining yonoq o'simtalari va dimog' suyagidan",
+      "Til osti suyagi va hiqildoq tog'aylaridan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 96,
+    "question": "Emalning asosiy tuzilmaviy birligi nima?",
+    "options": [
+      "Odontoblast",
+      "Dentin naychasi",
+      "Emal prizmasi",
+      "Osteon"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 97,
+    "question": "Pulpadan emalgacha dentinni qaysi tuzilmalar kesib o'tadi?",
+    "options": [
+      "Gavers kanallari",
+      "Sharpey tolalari",
+      "Emal prizmalari",
+      "Dentin naychalari"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 98,
+    "question": "Dentinni qaysi hujayralar hosil qiladi?",
+    "options": [
+      "Ameloblastlar",
+      "Odontoblastlar",
+      "Osteoklastlar",
+      "Sementoblastlar"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 99,
+    "question": "Emalni qaysi hujayralar hosil qiladi?",
+    "options": [
+      "Sementotsitlar",
+      "Odontoblastlar",
+      "Fibroblastlar",
+      "Ameloblastlar"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 100,
+    "question": "Yetuk emaldagi noorganik moddalarning taxminiy miqdori (massa bo'yicha) qancha?",
+    "options": [
+      "Taxminan 30%",
+      "Taxminan 45%",
+      "Taxminan 70%",
+      "Taxminan 96%"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 101,
+    "question": "Vaqtinchalik (sut) tishlovda nechta tish bo'ladi?",
+    "options": [
+      "24",
+      "32",
+      "28",
+      "20"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 102,
+    "question": "FDI tizimida 36 raqami bilan qaysi tish belgilanadi?",
+    "options": [
+      "Pastki jag' chap tomondagi ikkinchi premolyar",
+      "Yuqori jag' chap tomondagi birinchi molyar",
+      "Pastki jag' chap tomondagi birinchi molyar",
+      "Pastki jag' o'ng tomondagi birinchi molyar"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 103,
+    "question": "FDI tizimida 55 raqami bilan qaysi tish belgilanadi?",
+    "options": [
+      "Yuqori jag' o'ng tomondagi sut qoziq tishi",
+      "Yuqori jag' o'ng tomondagi ikkinchi doimiy premolyar",
+      "Yuqori jag' o'ng tomondagi ikkinchi sut molyari",
+      "Pastki jag' o'ng tomondagi ikkinchi sut molyari"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 104,
+    "question": "Yuqori jag' birinchi molyari odatda nechta ildizga ega?",
+    "options": [
+      "Ikkita",
+      "Uchta",
+      "To'rtta",
+      "Bitta"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 105,
+    "question": "Pastki jag' birinchi molyari odatda nechta ildizga ega?",
+    "options": [
+      "Ikkita",
+      "Uchta",
+      "Bitta",
+      "To'rtta"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 106,
+    "question": "So'lak pH ning me'yoriy oralig'i qancha?",
+    "options": [
+      "1,5–2,5",
+      "8,5–9,5",
+      "6,5–7,5",
+      "3,0–4,0"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 107,
+    "question": "Emal remineralizatsiyasi nima?",
+    "options": [
+      "Chaynashda emalning yeyilishi",
+      "Kalsiy va fosfat ionlarining emalga qayta kirishi",
+      "Emal kristallarining kislotalarda erishi",
+      "Emalda tish toshining hosil bo'lishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 108,
+    "question": "So'lakning qaysi fermenti kraxmalni parchalaydi?",
+    "options": [
+      "Pepsin",
+      "Lipaza",
+      "Lizotsim",
+      "Amilaza"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 109,
+    "question": "So'lakning qaysi fermenti bakteriyalar hujayra devorini buzib, antibakterial ta'sir ko'rsatadi?",
+    "options": [
+      "Amilaza",
+      "Maltaza",
+      "Lizotsim",
+      "Tripsin"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 110,
+    "question": "Ftoridlar ta'sirida emal gidroksiapatiti qaysi birikmaga aylanadi?",
+    "options": [
+      "Karbonatapatit",
+      "Xlorapatit",
+      "Ftorapatit",
+      "Oktakalsiy fosfat"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 111,
+    "question": "Engl bo'yicha okklyuziya tasnifi qaysi belgiga asoslangan?",
+    "options": [
+      "Tish yoylarining shakliga",
+      "Birinchi doimiy molyarlarning o'zaro munosabatiga",
+      "Kesuvchi tishlar qoplanish chuqurligiga",
+      "Yuqori va pastki qoziq tishlar munosabatiga"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 112,
+    "question": "Engl bo'yicha I sinf uchun nima xos?",
+    "options": [
+      "Birinchi molyarlar orasida okklyuzion kontaktning yo'qligi",
+      "Yuqori birinchi molyarning mezial lunj do'mbog'i pastkisining lunj egatida",
+      "Pastki birinchi molyarning yuqorisiga nisbatan distal holati",
+      "Pastki birinchi molyarning yuqorisiga nisbatan mezial holati"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 113,
+    "question": "Engl bo'yicha II sinfga molyarlarning qaysi munosabati mos keladi?",
+    "options": [
+      "Molyarlarning kesishgan munosabati",
+      "Molyarlarning neytral munosabati",
+      "Pastki birinchi molyarning mezial holati",
+      "Pastki birinchi molyarning distal holati"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 114,
+    "question": "Engl bo'yicha III sinfga molyarlarning qaysi munosabati mos keladi?",
+    "options": [
+      "Pastki birinchi molyarning distal holati",
+      "Molyarlarning neytral munosabati",
+      "Molyarlar orasidagi vertikal tirqish",
+      "Pastki birinchi molyarning mezial holati"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 115,
+    "question": "Doimiy tishlarning qaysi tishlov turi fiziologik hisoblanadi?",
+    "options": [
+      "Chuqur jarohatlovchi",
+      "Ortognatik",
+      "Ochiq",
+      "Kesishgan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 116,
+    "question": "Siferblat bo'yicha o'naqay shifokorga qaysi ish zonasi mos keladi?",
+    "options": [
+      "Soat 12 dan 2 gacha",
+      "Soat 4 dan 7 gacha",
+      "Soat 2 dan 4 gacha",
+      "Soat 7 dan 12 gacha"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 117,
+    "question": "Qaysi uchlik borning eng yuqori aylanish tezligini ta'minlaydi?",
+    "options": [
+      "Turbinali",
+      "Burchakli pasaytiruvchi",
+      "Endodontik",
+      "To'g'ri mexanik"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 118,
+    "question": "Preparatsiyada suv bilan sovutish nima uchun ishlatiladi?",
+    "options": [
+      "Pulpaning qizib ketishini oldini olish uchun",
+      "Borni uchlikda mahkamlash uchun",
+      "Qattiq to'qimalarni bo'yash uchun",
+      "Tish karashini olib tashlash uchun"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 119,
+    "question": "Ish vaqtida shifokor belining holati qanday bo'lishi kerak?",
+    "options": [
+      "To'g'ri, oldinga engashmagan",
+      "Oldinga kuchli egilgan",
+      "Orqaga og'gan",
+      "Bemor tomonga burilgan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 120,
+    "question": "Turbinali uchlikda bor qanday usulda mahkamlanadi?",
+    "options": [
+      "Magnit bilan",
+      "Qulf bilan (RA)",
+      "Friksion usulda (FG)",
+      "Rezba bilan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 121,
+    "question": "Asosiy diagnostik to'plamga qaysi asboblar kiradi?",
+    "options": [
+      "Shtopfer, gladilka, shpatel",
+      "Bor, fayl, pulpoekstraktor",
+      "Qisqich, elevator, kyuretka",
+      "Ko'zgu, zond, pinset"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 122,
+    "question": "Stomatologik ko'zgu nima uchun ishlatiladi?",
+    "options": [
+      "Plomba materialini kiritish uchun",
+      "Ildiz kanali uzunligini o'lchash uchun",
+      "Yumshagan dentinni olib tashlash uchun",
+      "Bilvosita ko'rish, yoritish va to'qimalarni surish uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 123,
+    "question": "Parodontal zond nima uchun mo'ljallangan?",
+    "options": [
+      "Ildiz kanalidan pulpani olib tashlash uchun",
+      "Plastinkada sementni qorish uchun",
+      "Parodontal cho'ntak chuqurligini o'lchash uchun",
+      "Kovakda amalgamani kondensatsiya qilish uchun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 124,
+    "question": "Kariyes kovagining mavjudligi va uning sezgirligi qaysi asbob bilan aniqlanadi?",
+    "options": [
+      "Shpatel bilan",
+      "Pinset bilan",
+      "Stomatologik zond bilan",
+      "Stomatologik ko'zgu bilan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 125,
+    "question": "Stomatologik pinset nima uchun qo'llaniladi?",
+    "options": [
+      "Qattiq to'qimalarni preparatsiya qilish uchun",
+      "Implant qimirlashini o'lchash uchun",
+      "Tishlarni olish uchun",
+      "Paxta valiklar va mayda buyumlarni o'tkazish uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 126,
+    "question": "Kariyesni davolashda sharsimon bor odatda nima uchun ishlatiladi?",
+    "options": [
+      "Ildiz kanalini plombalash uchun",
+      "Plombani sayqallash uchun",
+      "Yumshagan dentinni olib tashlash uchun",
+      "Qolip olish uchun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 127,
+    "question": "Ildiz kanaliga mexanik ishlov berish uchun qaysi qo'l asbobi qo'llaniladi?",
+    "options": [
+      "Ekskavator",
+      "Shtopfer",
+      "K-fayl",
+      "Gladilka"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 128,
+    "question": "Guttaperchani lateral kondensatsiya qilish uchun qaysi asbob ishlatiladi?",
+    "options": [
+      "Spreder",
+      "Rimer",
+      "Ekskavator",
+      "Pulpoekstraktor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 129,
+    "question": "Ildiz kanallarini obturatsiya qilish uchun asosiy material sifatida qaysi biri ishlatiladi?",
+    "options": [
+      "Fosfat-sement",
+      "Kompozit",
+      "Guttapercha",
+      "Amalgama"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 130,
+    "question": "Matritsa va matritsa ushlagich nima uchun qo'llaniladi?",
+    "options": [
+      "Tish karashlarini olib tashlash uchun",
+      "Tish rangini aniqlash uchun",
+      "Tishni so'lakdan ajratish uchun",
+      "Tishning kontakt devorini tiklash uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 131,
+    "question": "Tish alveoladan qaysi asbob bilan olinadi?",
+    "options": [
+      "Qisqich bilan",
+      "Ko'zgu bilan",
+      "Ekskavator bilan",
+      "Shtopfer bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 132,
+    "question": "Jarrohlik stomatologiyasida elevator nima uchun qo'llaniladi?",
+    "options": [
+      "Yarani tikish uchun",
+      "Ildiz va tishlarni chiqarish (lyuksatsiya) uchun",
+      "Cho'ntak chuqurligini o'lchash uchun",
+      "Qolip massasini qorish uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 133,
+    "question": "Tish olingandan so'ng kyuretaj qoshiq nima uchun ishlatiladi?",
+    "options": [
+      "Ildiz kanalini kengaytirish uchun",
+      "Qolip olishda milkni surish uchun",
+      "Lunkadan granulyatsiyalarni olib tashlash uchun",
+      "Plombani tekislash uchun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 134,
+    "question": "Qolip qoshig'i nima uchun mo'ljallangan?",
+    "options": [
+      "Ish maydonini so'lakdan ajratish uchun",
+      "Qolip massasini og'iz bo'shlig'iga kiritish uchun",
+      "Tish ildizlarini lunkadan olib tashlash uchun",
+      "Olinadigan protezni sayqallash uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 135,
+    "question": "Alginat qolip massasi nimada qoriladi?",
+    "options": [
+      "Rezina kosachada shpatel bilan",
+      "Shisha plastinkada gladilka bilan",
+      "Avtoklavda",
+      "Sterilizatsiya lotogida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 136,
+    "question": "Stomatologning shaxsiy himoya vositalariga nimalar kiradi?",
+    "options": [
+      "Avtoklav, quruq issiqlik shkafi",
+      "Ko'zgu, zond, pinset",
+      "So'lak so'rg'ich, changyutgich",
+      "Qo'lqop, niqob, himoya ko'zoynagi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 137,
+    "question": "Stomatologik asboblarga ishlov berishning to'g'ri ketma-ketligi qanday?",
+    "options": [
+      "Sterilizatsiya, sterilizatsiyadan oldingi tozalash, dezinfeksiya",
+      "Sterilizatsiyadan oldingi tozalash, sterilizatsiya, dezinfeksiya",
+      "Sterilizatsiya, dezinfeksiya, sterilizatsiyadan oldingi tozalash",
+      "Dezinfeksiya, sterilizatsiyadan oldingi tozalash, sterilizatsiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 138,
+    "question": "JSST tavsiyasiga ko'ra qo'llarni spirtli antiseptik bilan ishlash qancha davom etadi?",
+    "options": [
+      "20–30 soniya",
+      "10 daqiqa",
+      "2–3 soniya",
+      "5 daqiqa"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 139,
+    "question": "Tibbiy qo'lqoplarni qachon almashtirish kerak?",
+    "options": [
+      "Haftada bir marta",
+      "Faqat ko'rinadigan ifloslanishda",
+      "Smenada bir marta",
+      "Har bir bemordan keyin"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 140,
+    "question": "Sterilizatsiya samaradorligini nazorat qilishning qaysi usuli eng ishonchli hisoblanadi?",
+    "options": [
+      "Ish vaqtini o'lchash",
+      "Ushlab ko'rib tekshirish",
+      "Asboblarni ko'zdan kechirish",
+      "Biologik indikatorlar"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 141,
+    "question": "Stomatologik bemorning tibbiy kartasi maqomiga ko'ra qanday hujjat hisoblanadi?",
+    "options": [
+      "Faqat statistik",
+      "Faqat moliyaviy",
+      "Tibbiy va yuridik",
+      "Shifokorning shaxsiy qaydi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 142,
+    "question": "Tibbiy kartaning qaysi bo'limida har bir tashrifdagi davolash jarayoni yoziladi?",
+    "options": [
+      "Davolash kundaligida",
+      "Shikoyatlar bo'limida",
+      "O'tkazilgan kasalliklar bo'limida",
+      "Pasport qismida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 143,
+    "question": "Bemor taklif qilingan davolashdan bosh tortsa, shifokor nima qilishi kerak?",
+    "options": [
+      "Bemor roziligisiz davolashni o'tkazish",
+      "Bemorning ish joyiga bu haqda xabar berish",
+      "Bemor imzosi bilan yozma rad etishni rasmiylashtirish",
+      "Tibbiy kartaga hech qanday yozuv qilmaslik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 144,
+    "question": "Hamkasbi ishida kamchilik aniqlagan shifokor qanday yo'l tutishi kerak?",
+    "options": [
+      "Bemor oldida hamkasbini batafsil tanqid qilish",
+      "Hamkasbi xatolarini bemor oldida muhokama qilmaslik",
+      "Bemorga sudga murojaat qilishni maslahat berish",
+      "Xato haqida ijtimoiy tarmoqlarda xabar berish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 145,
+    "question": "Voyaga yetmagan bemorni davolash uchun xabardor qilingan rozilikni kim beradi?",
+    "options": [
+      "Klinika hamshirasi",
+      "Ota-ona yoki qonuniy vakil",
+      "Katta aka yoki opa",
+      "Sinf rahbari"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 146,
+    "question": "Kariyesning kimyoviy-parazitar nazariyasi muallifi kim?",
+    "options": [
+      "Uilyam Miller",
+      "Maykl Buonokore",
+      "Grin Vardiman Blek",
+      "Pyer Foshar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 147,
+    "question": "Kariyesning to'rt omilli modelida Keys triadasiga qaysi omil qo'shilgan?",
+    "options": [
+      "Bemor yoshi",
+      "Irsiyat",
+      "Ovqat harorati",
+      "Vaqt"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 148,
+    "question": "Emalning boshlang'ich kariyesi klinik jihatdan qanday namoyon bo'ladi?",
+    "options": [
+      "Bo'rsimon oq dog' bilan",
+      "Dentindagi chuqur kovak bilan",
+      "Milkdagi oqma bilan",
+      "Tish qimirlashi bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 149,
+    "question": "Kariyes paydo bo'lishi asosida qaysi jarayon yotadi?",
+    "options": [
+      "Bakteriyalarning organik kislotalari ta'sirida emal demineralizatsiyasi",
+      "Emalda kalsiy tuzlarining to'planishi",
+      "Chaynashda emalning mexanik yeyilishi",
+      "Tish chiqquncha emal shakllanishining buzilishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 150,
+    "question": "Qaysi mikroorganizmlar asosan dentinda kariyesning rivojlanishi bilan bog'liq?",
+    "options": [
+      "Aspergillus zamburug'lari",
+      "Ichak tayoqchalari",
+      "Stafilokokklar",
+      "Laktobatsillalar"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 151,
+    "question": "P. Fauchard (P. Fosh'ar) stomatologiya tarixiga nima bilan kirgan?",
+    "options": [
+      "Stomatologiyani tibbiyotning mustaqil sohasiga ajratgan",
+      "Karies bo'shliqlari tasnifini taklif qilgan",
+      "Rentgen nurlarini va ularning qo'llanilishini kashf etgan",
+      "Og'riqsizlantirish uchun birinchi bo'lib azot oksidini qo'llagan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 152,
+    "question": "Ibn Sinoning qaysi asarida tish kasalliklari va ularni davolash haqida ma'lumotlar bayon etilgan?",
+    "options": [
+      "«Al-Hoviy» (qamrovli kitob)",
+      "«Tib qonunlari»",
+      "«At-Tasrif» (jarrohlik risolasi)",
+      "«Kitob ash-Shifo»"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 153,
+    "question": "H. Uells (1844) tish olishda og'riqsizlantirish uchun birinchi bo'lib qaysi vositani qo'llagan?",
+    "options": [
+      "Kokain",
+      "Azot (I) oksidi",
+      "Dietil efir",
+      "Xloroform"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 154,
+    "question": "1840-yildagi qaysi voqea oliy stomatologik ta'limga asos solgan?",
+    "options": [
+      "P. Foshar risolasining nashr etilishi",
+      "Baltimorda tish jarrohligi kollejining ochilishi",
+      "Jahon stomatologlar federatsiyasi FDI ning tashkil etilishi",
+      "Rentgen nurlarining kashf etilishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 155,
+    "question": "XIX asr oxiridagi qaysi kashfiyot 1896-yildayoq tishlarning birinchi suratini olish imkonini berdi?",
+    "options": [
+      "Kokain bilan mahalliy og'riqsizlantirishning kashf etilishi",
+      "Turbinali uchlikning yaratilishi",
+      "Oyoq bilan harakatlanuvchi bormashinaning ixtiro qilinishi",
+      "V. Rentgen tomonidan rentgen nurlarining kashf etilishi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 156,
+    "question": "Stomatologik bemorning tibbiy kartasidagi xato yozuv qanday to'g'ri tuzatiladi?",
+    "options": [
+      "Yozuv yopishtirib berkitiladi va ustidan yoziladi",
+      "Korrektor bilan bo'yab, qaytadan yoziladi",
+      "Varaq olib tashlanib, karta to'liq qayta yoziladi",
+      "Bitta chiziq bilan o'chirib, sana va imzo qo'yiladi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 157,
+    "question": "Bemorning xabardor qilingan ixtiyoriy roziligi qachon olinishi kerak?",
+    "options": [
+      "Tibbiy aralashuv boshlanishidan oldin",
+      "Faqat jarrohlik aralashuvidan oldin",
+      "Faqat asoratlar paydo bo'lganda",
+      "Davolash tugaganidan keyin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 158,
+    "question": "Bemor tashxisini uning roziligisiz begona shaxslar bilan muhokama qilish qaysi tamoyilni buzadi?",
+    "options": [
+      "Hamkasblik",
+      "Adolat",
+      "Shifokorlik siri",
+      "Kasbiy kompetentlik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 159,
+    "question": "Karies, pulpit va periodontitni davolash qaysi yo'nalish vakolatiga kiradi?",
+    "options": [
+      "Ortodontiya",
+      "Jarrohlik stomatologiyasi",
+      "Ortopedik stomatologiya",
+      "Terapevtik stomatologiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 160,
+    "question": "Shifokorning ehtiyotsiz so'zlari yoki harakatlari tufayli bemor holatining yomonlashuvi qanday ataladi?",
+    "options": [
+      "Simulyatsiya",
+      "Yatrogeniya",
+      "Egrotogeniya",
+      "Aggravatsiya"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 161,
+    "question": "Tishning qaysi to'qimasi tiklanish qobiliyatiga ega emas, chunki uni hosil qiluvchi hujayralar tish chiqqanidan keyin yo'qoladi?",
+    "options": [
+      "Sement",
+      "Emal",
+      "Pulpa",
+      "Dentin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 162,
+    "question": "Qaysi hujayralar dentin hosil qiladi va tishning butun hayoti davomida saqlanib qoladi?",
+    "options": [
+      "Odontoblastlar",
+      "Sementoblastlar",
+      "Osteoblastlar",
+      "Ameloblastlar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 163,
+    "question": "Tish bo'yni sohasida emal va sementning qaysi o'zaro joylashuvi eng ko'p uchraydi?",
+    "options": [
+      "Emal va sement orasida oraliq bor",
+      "Emal sementni qoplab turadi",
+      "Sement emalni qoplab turadi",
+      "Emal va sement uchma-uch tutashadi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 164,
+    "question": "Parodont tarkibiga qaysi tuzilmalar kiradi?",
+    "options": [
+      "Milk, periodont, sement, alveolyar suyak",
+      "Pulpa, periodont, emal, milk",
+      "Milk, lunj shilliq qavati, til, tanglay",
+      "Emal, dentin, pulpa, sement"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 165,
+    "question": "Periodont tolalarining qaysi guruhi eng ko'p sonli bo'lib, tish o'qi bo'ylab yo'nalgan bosimga qarshilik ko'rsatadi?",
+    "options": [
+      "Qiya tolalar",
+      "Apikal tolalar",
+      "Gorizontal tolalar",
+      "Alveolyar qirra tolalari"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 166,
+    "question": "FDI tizimi bo'yicha tishning ikki raqamli kodidagi birinchi raqam nimani bildiradi?",
+    "options": [
+      "Jag' kvadranti va tishlar turi (doimiy yoki sut tishlari)",
+      "Tish ildizlari va ildiz kanallari soni",
+      "Tishning o'rta chiziqdan boshlab tartib raqami",
+      "Tishning guruhga mansubligi (kurak, qoziq, oziq)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 167,
+    "question": "FDI tizimida 75 kodi qaysi tishni bildiradi?",
+    "options": [
+      "Pastki jag' chap tomondagi ikkinchi premolyar",
+      "Pastki jag' chap tomondagi ikkinchi sut molyari",
+      "Pastki jag' chap tomondagi birinchi sut molyari",
+      "Pastki jag' o'ng tomondagi ikkinchi sut molyari"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 168,
+    "question": "Me'yorda yon tishlarning qaysi do'mboqlari tayanch (funksional) hisoblanadi?",
+    "options": [
+      "Ikkala jag'ning faqat til va tanglay do'mboqlari",
+      "Ikkala jag'ning faqat lunj do'mboqlari",
+      "Yuqori tishlarning tanglay va pastki tishlarning lunj do'mboqlari",
+      "Yuqori tishlarning lunj va pastki tishlarning til do'mboqlari"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 169,
+    "question": "Ortognatik prikusda qaysi tishlar faqat bitta antagonist bilan kontaktda bo'ladi?",
+    "options": [
+      "Pastki markaziy kurak tishlar va yuqori uchinchi oziq tishlar",
+      "Yuqori qoziq tishlar va pastki birinchi oziq tishlar",
+      "Yuqori markaziy kurak tishlar va pastki uchinchi oziq tishlar",
+      "Pastki qoziq tishlar va yuqori ikkinchi kichik oziq tishlar"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 170,
+    "question": "Pastki yon tishlarning lunj do'mboqlari bo'ylab o'tuvchi, yuqoriga botiq sagittal okklyuzion egri chiziq qanday ataladi?",
+    "options": [
+      "Uilson egri chizig'i",
+      "Shpee egri chizig'i",
+      "Monson sferasi",
+      "Kamper gorizontali"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 171,
+    "question": "V. Millerning karies kimyoviy-parazitar nazariyasining mohiyati nimada?",
+    "options": [
+      "Emal kalsiyining xelatlovchi moddalar bilan bog'lanishi",
+      "Organik matritsaning proteolitik fermentlar bilan erishi",
+      "Emalning bakterial kislotalar ta'sirida demineralizatsiyasi",
+      "Pulpa tomonidan qattiq to'qimalar trofikasining buzilishi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 172,
+    "question": "Keys triadasini qaysi uchta omil tashkil etadi?",
+    "options": [
+      "Mikroorganizmlar, oqsillar, so'lak",
+      "So'lak, ftoridlar, vaqt",
+      "Irsiyat, ovqatlanish, gigiyena",
+      "Mikroorganizmlar, uglevodlar, moyil tish"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 173,
+    "question": "Streptococcus mutansning qaysi xususiyati saxaroza ishtirokida tish karashining yopishishi va to'planishini ta'minlaydi?",
+    "options": [
+      "Noqulay sharoitda spora hosil qilish",
+      "Mochevinadan ammiak ishlab chiqarish",
+      "Oqsillar parchalanishida vodorod sulfid hosil qilish",
+      "Hujayradan tashqari glyukanlar sintezi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 174,
+    "question": "Emalning boshlang'ich kariesida (dog' bosqichi) qaysi zona eng katta g'ovaklikka ega?",
+    "options": [
+      "Yuza zona",
+      "Shaffof zona",
+      "Zararlanish tanasi",
+      "Qorong'i zona"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 175,
+    "question": "Nima uchun dog' bosqichidagi kariesda emalning yuza qavati nisbatan saqlanib qoladi?",
+    "options": [
+      "Chunki unda gidroksiapatit bo'lmaydi",
+      "Chunki unda organik moddalar ko'proq bo'ladi",
+      "So'lak va karashdagi ionlar hisobiga remineralizatsiya tufayli",
+      "Chunki kislotalar emal orqali diffuziyalanmaydi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 176,
+    "question": "Spolding tasnifiga ko'ra yumshoq to'qimalarga yoki suyakka kiruvchi asboblar qaysi toifaga kiradi?",
+    "options": [
+      "Kritik",
+      "Kritik bo'lmagan",
+      "Past xavfli",
+      "Yarim kritik"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 177,
+    "question": "Sterilizatsiya dezinfeksiyadan nimasi bilan farq qiladi?",
+    "options": [
+      "Faqat ko'rinadigan ifloslanishlarni ketkazadi",
+      "Faqat bakteriyalarning vegetativ shakllarini yo'q qiladi",
+      "Barcha mikroorganizmlarni, shu jumladan sporalarni yo'q qiladi",
+      "Mikroblar o'sishini faqat terida to'xtatadi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 178,
+    "question": "Stomatologning «to'rt qo'lda» ishlashining asosiy maqsadi nima?",
+    "options": [
+      "Aspiratsion tizimdan foydalanishdan voz kechish",
+      "Bemorni qabul qilish davomiyligini uzaytirish",
+      "Samaradorlikni oshirish va shifokor charchog'ini kamaytirish",
+      "Bir vaqtning o'zida ikki bemorni davolash imkoniyati"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 179,
+    "question": "O'tirib ishlaganda shifokor tanasining qaysi holati ergonomika talablariga mos keladi?",
+    "options": [
+      "Orqa oldinga egilgan, oyoqlar chalishtirilgan",
+      "Yelkalar ko'tarilgan, tirsaklar yon tomonga uzoqlashgan",
+      "Orqa tik, sonlar polga parallel, oyoq kaftlari polda",
+      "Stul chetida o'tirish, oyoqlar uning ostiga yig'ilgan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 180,
+    "question": "Bug' bilan sterilizatsiya usuli (avtoklavlash) nimaga asoslangan?",
+    "options": [
+      "Ultrabinafsha nurlanish ta'siriga",
+      "Quruq issiq havo ta'siriga",
+      "Yuqori chastotali ultratovush tebranishlari ta'siriga",
+      "Bosim ostidagi to'yingan suv bug'ining ta'siriga"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 181,
+    "question": "Blek bo'yicha qo'l asbobining uch sonli formulasidagi birinchi son nimani bildiradi?",
+    "options": [
+      "Asbob dastasining uzunligini santimetrlarda",
+      "Ishchi qismning uzunligini millimetrlarda",
+      "Ishchi qismning kengligini millimetrning o'ndan bir ulushlarida",
+      "Ishchi qismning burchagini aylananing yuzdan bir ulushlarida"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 182,
+    "question": "Qo'l asbobining qaysi qismi dastani ishchi qism bilan tutashtiradi va uning burchagini belgilaydi?",
+    "options": [
+      "Bo'yin (sterjen)",
+      "Dasta",
+      "Ishchi qism",
+      "Kesuvchi qirra"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 183,
+    "question": "Quyidagi qo'l asboblaridan qaysi biri kesuvchi asboblarga kiradi?",
+    "options": [
+      "Shtopfer",
+      "Gladilka",
+      "Emal teshasi",
+      "Amalgamtreger"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 184,
+    "question": "Pastki jag' tishlarini olish uchun qisqichlar yuqori jag' qisqichlaridan nimasi bilan farq qiladi?",
+    "options": [
+      "Jag'chalari dastalariga nisbatan burchak ostida joylashgan",
+      "Jag'chalari va dastalari bir to'g'ri chiziqda joylashgan",
+      "Dastalari S-simon egilgan",
+      "Jag'chalari nayzasimon egilgan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 185,
+    "question": "Qaysi moslama okklyudatordan farqli ravishda pastki jag' harakatlarini takrorlaydi?",
+    "options": [
+      "Parallelometr",
+      "Artikulyator",
+      "Kyuveta",
+      "Yuz yoyi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 186,
+    "question": "Stomatolog shifokorning kasbiy kompetentligi tushunchasiga nima kiradi?",
+    "options": [
+      "O'qimasdan katta ish staji",
+      "Chet tilini bilish",
+      "Sifatli yordam ko'rsatish imkonini beruvchi bilim, ko'nikma va malakalar",
+      "Qimmatbaho uskunaga ega bo'lish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 187,
+    "question": "Stomatolog shifokor uchun qaysi kasbiy xavf eng xos?",
+    "options": [
+      "Is gazidan zaharlanish",
+      "Yuqori dozadagi radiatsiya",
+      "Hayvonlar tishlashi",
+      "Tayanch-harakat apparati buzilishlari (bo'yin, bel, qo'l panjalari)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 188,
+    "question": "J. Bordenning qaysi ixtirosi (1957) tishlarni preparatsiya qilishni ancha tezlashtirdi?",
+    "options": [
+      "Ultratovushli skeyler",
+      "Polimerizatsiya lampasi",
+      "Pedalli bormashina",
+      "Yuqori tezlikli havo turbinali uchlik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 189,
+    "question": "Olmosli borning ta'sir mexanizmi qattiq qotishmali bordan nimasi bilan farq qiladi?",
+    "options": [
+      "Ikkalasi ham tig'lari bilan, ammo turli tezlikda kesadi",
+      "Olmosli bor tig'lari bilan kesadi, qattiq qotishmali bor abraziv bilan jilvirlaydi",
+      "Olmosli bor abraziv bilan jilvirlaydi, qattiq qotishmali bor tig'lari bilan kesadi",
+      "Ikkalasi ham abraziv bilan, ammo turli donadorlikda jilvirlaydi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 190,
+    "question": "Yumshagan karies dentinini qaysi bor bilan va qanday tezlikda olib tashlash tavsiya etiladi?",
+    "options": [
+      "Fissurali bor bilan yuqori tezlikda sovutishsiz",
+      "Finir bilan yuqori tezlikda",
+      "Turbinali uchlikda olmosli alangasimon kallak bilan",
+      "Sharsimon bor bilan past tezlikda"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 191,
+    "question": "Ch. Gudir (1844) stomatologiya tarixiga nima bilan kirgan?",
+    "options": [
+      "Plomba amalgamasini yaratish",
+      "Azot (I) oksidini kashf qilish",
+      "Kauchukni vulkanizatsiyalash — protez bazislari uchun material berdi",
+      "Tish cho'tkasini ixtiro qilish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 192,
+    "question": "Kimning hissasi (1867) antiseptikaga asos bo'lgan, usiz zamonaviy jarrohlik, jumladan stomatologik jarrohlik mumkin emas?",
+    "options": [
+      "Xoras Uells",
+      "Pyer Foshar",
+      "Jozef Lister",
+      "Chapin Xarris"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 193,
+    "question": "Ortoped stomatolog vakolatiga nima kiradi?",
+    "options": [
+      "Qoplamalar, ko'prik va olinadigan protezlar tayyorlash",
+      "Breketlar bilan tishlovni tuzatish",
+      "Karies va pulpitni davolash",
+      "Tish olish"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 194,
+    "question": "Stomatologiya fakulteti bitiruvchisi tor mutaxassislikni qanday yo'l bilan oladi?",
+    "options": [
+      "Assistent sertifikatini olish",
+      "Mutaxassislik bo'yicha klinik ordinatura (magistratura)da o'qish",
+      "Faqat bir yil ish staji",
+      "Chet tili imtihonini topshirish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 195,
+    "question": "Lunj asosini qaysi muskul tashkil etadi?",
+    "options": [
+      "Lunj muskuli",
+      "Chaynov muskuli",
+      "Chakka muskuli",
+      "Og'iz aylana muskuli"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 196,
+    "question": "Tilning oldingi 2/3 qismining umumiy sezuvchanligini qaysi nerv ta'minlaydi?",
+    "options": [
+      "Til-halqum nervi",
+      "Til osti nervi",
+      "Til nervi (uch shoxli nerv tarmog'i)",
+      "Yuz nervi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 197,
+    "question": "Og'iz dahlizining o'tish burmasi deb nimaga aytiladi?",
+    "options": [
+      "Til ostidagi burmaga",
+      "Qattiq va yumshoq tanglay chegarasiga",
+      "Alveolyar o'simta shilliq qavatining lab yoki lunjga o'tish joyiga",
+      "Og'iz burchagidagi burmaga"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 198,
+    "question": "Gidrodinamik nazariya dentin sezuvchanligini nima bilan izohlaydi?",
+    "options": [
+      "Dentin naychalaridagi suyuqlik harakati pulpa nerv uchlarini qitiqlashi bilan",
+      "Odontoblastlarning qisqarishi bilan",
+      "Emalning so'lak bilan kimyoviy reaksiyasi bilan",
+      "Emalda nervlar borligi bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 199,
+    "question": "Ildiz sementini qaysi hujayralar hosil qiladi?",
+    "options": [
+      "Sementoblastlar",
+      "Odontoblastlar",
+      "Osteoklastlar",
+      "Ameloblastlar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 200,
+    "question": "Milkni tish yuzasiga qaysi tuzilma biriktiradi?",
+    "options": [
+      "Pulpa",
+      "Sement",
+      "Alveolyar suyak",
+      "Biriktiruvchi epiteliy (epitelial birikish)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 201,
+    "question": "Kesuv tishning o'ng yoki chap tomonga mansubligini qaysi belgi bilan aniqlash mumkin (toj burchagi belgisi)?",
+    "options": [
+      "Kesuv qirrasi qavariq",
+      "Tojning mezial burchagi distal burchagidan o'tkirroq",
+      "Distal burchak mezialdan o'tkirroq",
+      "Ildiz mezial tomonga og'gan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 202,
+    "question": "FDI tizimi bo'yicha 61 kodi qaysi tishni bildiradi?",
+    "options": [
+      "Yuqori jag' chap tomon vaqtinchalik markaziy kesuv tishi",
+      "Yuqori jag' chap tomon doimiy markaziy kesuv tishi",
+      "Yuqori jag' o'ng tomon vaqtinchalik birinchi molyar",
+      "Pastki jag' chap tomon vaqtinchalik markaziy kesuv tishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 203,
+    "question": "Birinchi doimiy molyarlar necha yoshda chiqadi?",
+    "options": [
+      "12–13 yoshda",
+      "9–10 yoshda",
+      "17–25 yoshda",
+      "6–7 yoshda"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 204,
+    "question": "Emal yuzasida orttirilgan pellikulani so'lakning qaysi tarkibiy qismlari hosil qiladi?",
+    "options": [
+      "So'lak glikoproteinlari",
+      "Gemoglobin",
+      "Kollagen",
+      "Keratin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 205,
+    "question": "Kserostomiya deb nimaga aytiladi?",
+    "options": [
+      "Ta'm bilishning buzilishi",
+      "So'lak ajralishi kamayishi sababli og'iz qurishi",
+      "Og'izdan noxush hid kelishi",
+      "Ortiqcha so'lak ajralishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 206,
+    "question": "So'lakning qaysi oqsili uning kalsiy bilan to'yinganligini saqlab, kalsiy fosfat cho'kishiga to'sqinlik qiladi?",
+    "options": [
+      "Amilaza",
+      "Lizotsim",
+      "Immunoglobulin A",
+      "Staterin"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 207,
+    "question": "Chuqur tishlov uchun nima xos?",
+    "options": [
+      "Pastki kesuv tishlar yuqoridagilardan oldinda turadi",
+      "Kesuv tishlar orasida kontakt yo'q",
+      "Yuqori kesuv tishlar pastkilarini toj balandligining 1/3 qismidan ko'proq yopadi",
+      "Kesuv tishlar kesuv qirralari bilan jipslashadi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 208,
+    "question": "Ochiq tishlov uchun nima xos?",
+    "options": [
+      "Pastki molyarlarning mezial joylashuvi",
+      "Ma'lum sohada antagonist tishlar orasida kontakt bo'lmasligi",
+      "Kesuv tishlarning kesuv qirralari bilan jipslashuvi",
+      "Kesuv tishlarning 2/3 dan ko'p yopilishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 209,
+    "question": "Shifokor ko'zidan ishchi maydongacha qancha masofa optimal hisoblanadi?",
+    "options": [
+      "Taxminan 1 m",
+      "10–15 sm",
+      "35–40 sm",
+      "70–80 sm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 210,
+    "question": "Bemorning og'iz bo'shlig'i shifokorga nisbatan qaysi darajada bo'lishi kerak?",
+    "options": [
+      "Shifokor boshidan yuqorida",
+      "Shifokor belidan pastda",
+      "Shifokor tizzalari darajasida",
+      "Shifokor tirsaklari darajasida"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 211,
+    "question": "Uchlik nima uchun ichki yoritgich (optika) bilan jihozlanadi?",
+    "options": [
+      "Og'iz bo'shlig'idagi ishchi maydonni yoritish uchun",
+      "Materialni polimerizatsiya qilish uchun",
+      "Borni sterilizatsiya qilish uchun",
+      "Pulpani sovutish uchun"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 212,
+    "question": "Ko'rik paytida stomatologik ko'zgu qanday to'g'ri ushlanadi?",
+    "options": [
+      "Yetakchi qo'lda musht bilan",
+      "Yetakchi bo'lmagan qo'lda yozuv ruchkasi kabi",
+      "Ikki qo'l bilan",
+      "Kaft bilan labga tirab"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 213,
+    "question": "Ko'rik paytida tish yuzasi qaysi asbob bilan quritiladi?",
+    "options": [
+      "Ekskavator bilan",
+      "Suv-havo pistoleti bilan",
+      "Zond bilan",
+      "Gladilka bilan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 214,
+    "question": "Ildiz kanaliga pasta qaysi asbob bilan kiritiladi?",
+    "options": [
+      "Spreder bilan",
+      "H-fayl bilan",
+      "Pulpa ekstraktori bilan",
+      "Kanal to'ldirgich (Lentulo) bilan"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 215,
+    "question": "Razvyortka (reamer) K-fayldan nimasi bilan farq qiladi?",
+    "options": [
+      "Pulpani olib tashlash uchun mo'ljallangan",
+      "O'ramlari ko'proq va faqat tortish harakati bilan ishlaydi",
+      "Faqat plombalash uchun ishlatiladi",
+      "O'ramlari kamroq va aylanma harakat bilan ishlaydi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 216,
+    "question": "Plagger nima uchun mo'ljallangan?",
+    "options": [
+      "Ishchi uzunlikni o'lchash uchun",
+      "Kanalda guttaperchani vertikal kondensatsiya qilish uchun",
+      "Kanal og'zini kengaytirish uchun",
+      "Pulpani olib tashlash uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 217,
+    "question": "Ildizlarni olish ombirlari toji saqlangan tishlarni olish ombirlaridan nimasi bilan farq qiladi?",
+    "options": [
+      "Qulfi yo'qligi bilan",
+      "Tikanli keng yonoqchalari bilan",
+      "Yopilganda tutashadigan tor yonoqchalari bilan",
+      "Egilgan dastalari bilan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 218,
+    "question": "Igna ushlagich nima uchun ishlatiladi?",
+    "options": [
+      "Lunkani kengaytirish uchun",
+      "Ildizlarni olish uchun",
+      "Qolip olish uchun",
+      "Chok qo'yish uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 219,
+    "question": "Sterilizatsiyadan oldingi tozalash nima?",
+    "options": [
+      "Sporalarni yakuniy yo'q qilish",
+      "Asboblarni qadoqlash",
+      "Steril asboblarni saqlash",
+      "Sterilizatsiyadan oldin oqsil, yog' va dori qoldiqlarini olib tashlash"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 220,
+    "question": "Kimyoviy indikatorda sterilizatsiya sikli o'tganini nima ko'rsatadi?",
+    "options": [
+      "Paketning shishishi",
+      "Indikator rangining o'zgarishi",
+      "Hid paydo bo'lishi",
+      "Qadoqning qizishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 221,
+    "question": "Quruq issiqlik shkafida sterilizatsiyada qanday rejim qo'llaniladi?",
+    "options": [
+      "60 °C, 180 daqiqa",
+      "100 °C, 10 daqiqa",
+      "180 °C, 60 daqiqa",
+      "121 °C, 5 daqiqa"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 222,
+    "question": "Stomatologik bemorning hayot anamnezi (anamnesis vitae) nimalarni o'z ichiga oladi?",
+    "options": [
+      "Faqat rentgenografiya natijalari",
+      "Faqat tishga oid shikoyatlar",
+      "O'tkazilgan va umumiy kasalliklar, allergiya, zararli odatlar",
+      "Faqat ko'rik ma'lumotlari"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 223,
+    "question": "Bemor tajovuzkorlik qilsa, shifokor o'zini qanday tutishi kerak?",
+    "options": [
+      "Xotirjamlikni saqlab, vaziyatni odob bilan tushuntirish",
+      "Tushuntirishsiz qabulni darhol to'xtatish",
+      "Xuddi shunday ohangda javob berish",
+      "Shikoyat qilish bilan tahdid qilish"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 224,
+    "question": "Nima uchun chaynov tishlarining fissuralari kariesga ayniqsa moyil?",
+    "options": [
+      "Fissuralardagi emal eng qalin",
+      "U yerda pellikula bo'lmaydi",
+      "U yerga so'lak umuman kirmaydi",
+      "Ularda karash ushlanib qoladi va yomon tozalanadi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 225,
+    "question": "Nima uchun karies rivojlanishi uchun shakar iste'mol qilish chastotasi uning miqdoridan muhimroq?",
+    "options": [
+      "Shakar faqat bir martalik qabulda ta'sir qiladi",
+      "Ko'p miqdordagi shakar karashga ta'sir qilmaydi",
+      "Har bir qabul karash pH ini 20–40 daqiqaga kritik darajadan pasaytiradi",
+      "Tez-tez shakar iste'mol qilish pH ni oshiradi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 226,
+    "question": "Bioetikaning qaysi tamoyili bemorning o'z davolanishi haqida mustaqil qaror qabul qilish huquqini hurmat qilishni talab qiladi?",
+    "options": [
+      "Adolat",
+      "Zarar yetkazmaslik",
+      "Avtonomiya",
+      "Ezgulik qilish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 227,
+    "question": "«Avvalo zarar yetkazma» (primum non nocere) talabi bioetikaning qaysi tamoyiliga mos keladi?",
+    "options": [
+      "Maxfiylik",
+      "Avtonomiya",
+      "Adolat",
+      "Zarar yetkazmaslik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 228,
+    "question": "JSST ning og'iz bo'shlig'i salomatligi haqidagi ma'ruzasiga (2022) ko'ra dunyoda og'iz bo'shlig'ining eng keng tarqalgan kasalligi qaysi?",
+    "options": [
+      "Og'iz bo'shlig'i saratoni",
+      "Og'ir parodontit",
+      "Doimiy tishlarning davolanmagan kariesi",
+      "Tishlarning to'liq yo'qotilishi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 229,
+    "question": "Stomatolog faoliyatida adolat tamoyili nimani anglatadi?",
+    "options": [
+      "Bemorning davolanishdan bosh tortish huquqini",
+      "Eng kam shikast yetkazuvchi usulni tanlash majburiyatini",
+      "Maqomidan qat'i nazar barcha bemorlarga teng munosabatda bo'lishni",
+      "Shifokorlik sirini saqlash majburiyatini"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 230,
+    "question": "Agar zarur davolash stomatologning vakolatidan tashqariga chiqsa, u qanday yo'l tutishi kerak?",
+    "options": [
+      "Bemorga xavflar haqida aytmasdan davolashni o'tkazishi",
+      "Sababini tushuntirmasdan bemorni rad etishi",
+      "Davolashni assistentga topshirishi",
+      "Bemorni tegishli mutaxassisga yo'naltirishi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 231,
+    "question": "G.V. Blekning qaysi hissasi operativ (tiklovchi) stomatologiyaning asosini tashkil etadi?",
+    "options": [
+      "Bo'shliqlar tasnifi va preparatsiya qoidalari",
+      "Shisha-ionomer sementning yaratilishi",
+      "Emalni kislota bilan protravlashning kashf etilishi",
+      "Kompozitlar uchun Bis-GMA monomerining sintezi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 232,
+    "question": "M. Buonokorening (1955) qaysi kashfiyoti adgeziv stomatologiyaning asosi bo'ldi?",
+    "options": [
+      "Gibrid qavatning tavsiflanishi",
+      "Emalni fosfat kislota bilan protravlash",
+      "Shisha-ionomer sementning yaratilishi",
+      "Bis-GMA monomerining sintezi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 233,
+    "question": "R. Bouen taklif etgan qaysi monomer zamonaviy kompozit materiallarning asosiga aylandi?",
+    "options": [
+      "HEMA",
+      "TEGDMA",
+      "Metilmetakrilat",
+      "Bis-GMA"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 234,
+    "question": "Shisha-ionomer sementni kim ishlab chiqqan (1970-yillar boshi)?",
+    "options": [
+      "N. Nakabayashi",
+      "D. Smit va G. Blek",
+      "M. Buonokore va R. Bouen",
+      "A. Uilson va B. Kent"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 235,
+    "question": "N. Nakabayashi (1982) adgeziv stomatologiyaga qaysi tushunchani kiritgan?",
+    "options": [
+      "Gibrid qavat",
+      "C-omil",
+      "Stefan egri chizig'i",
+      "Surtilgan qavat (smear layer)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 236,
+    "question": "Stomatologiyaning qaysi yo'nalishi tish qatorlari nuqsonlarini olinadigan va olinmaydigan protezlar bilan tiklash bilan shug'ullanadi?",
+    "options": [
+      "Jarrohlik stomatologiyasi",
+      "Terapevtik stomatologiya",
+      "Ortopedik stomatologiya",
+      "Bolalar stomatologiyasi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 237,
+    "question": "Parodontologiya nimani o'rganadi?",
+    "options": [
+      "Tishni o'rab turgan to'qimalar kasalliklarini",
+      "Yuz-jag' sohasi o'smalarini",
+      "Tish pulpasi kasalliklarini",
+      "Tishlar joylashuvi va prikus anomaliyalarini"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 238,
+    "question": "Stomatologiyaning qaysi yo'nalishi tishlar joylashuvi va prikus anomaliyalarini tashxislash va tuzatish bilan shug'ullanadi?",
+    "options": [
+      "Endodontiya",
+      "Ortopedik stomatologiya",
+      "Ortodontiya",
+      "Implantologiya"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 239,
+    "question": "Terapevtik stomatologiya bo'limi sifatida endodontiya nimani o'rganadi?",
+    "options": [
+      "Pulpa va periapikal to'qimalar kasalliklarini",
+      "Og'iz bo'shlig'i shilliq qavati kasalliklarini",
+      "Chakka-pastki jag' bo'g'imi kasalliklarini",
+      "Jag'larning rivojlanish nuqsonlarini"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 240,
+    "question": "Stomatolog shifokorning uzluksiz kasbiy rivojlanishi nimani anglatadi?",
+    "options": [
+      "Ma'muriy lavozimda ketma-ket ko'tarilishni",
+      "Butun faoliyati davomida doimiy o'qish va malakasini oshirishni",
+      "Mutaxassislik bo'yicha staj uzilishlarisiz ishlashni",
+      "Oliy ma'lumot haqidagi diplomni bir marta olishni"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 241,
+    "question": "Og'iz dahlizini xususiy og'iz bo'shlig'idan nima ajratib turadi?",
+    "options": [
+      "Tanglay-til ravoqlari",
+      "Tish qatorlari va alveolyar o'simtalar",
+      "Lab va til yuganchalari",
+      "Qanot-pastki jag' burmalari"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 242,
+    "question": "Og'iz tubining asosini (diafragmasini) qaysi mushak hosil qiladi?",
+    "options": [
+      "Ikki qorinchali mushak",
+      "Iyak-til mushagi",
+      "Jag'-til osti mushagi",
+      "Bigizsimon-til osti mushagi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 243,
+    "question": "Og'iz dahlizi bilan xususiy og'iz bo'shlig'i o'rtasidagi chegara nima hisoblanadi?",
+    "options": [
+      "Lablar va lunjlar shilliq qavati",
+      "Tanglay-til va tanglay-halqum ravoqlari",
+      "Til yuganchasi va til osti burmalari",
+      "Tish qatorlari va alveolyar o'simtalar"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 244,
+    "question": "Til mushaklarining harakat innervatsiyasini qaysi nerv ta'minlaydi?",
+    "options": [
+      "Til osti nervi (XII juft)",
+      "Til-halqum nervi (IX juft)",
+      "Yuz nervi (VII juft)",
+      "Til nervi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 245,
+    "question": "Qattiq tanglayda o'rta chiziq bo'ylab yuqori markaziy kurak tishlar ortida bevosita qaysi tuzilma joylashgan?",
+    "options": [
+      "Tanglay chuqurchalari",
+      "Yumshoq tanglay tilchasi",
+      "Kurak tish so'rg'ichi",
+      "Qanotsimon-pastki jag' burmasi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 246,
+    "question": "Emal yuzasiga perikimatlar ko'rinishida chiquvchi emal o'sish chiziqlari qanday ataladi?",
+    "options": [
+      "Ouenning kontur chiziqlari",
+      "Ebner chiziqlari",
+      "Retsius chiziqlari (yo'llari)",
+      "Gunter–Shreger yo'llari"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 247,
+    "question": "Peritubulyar dentin intertubulyar dentindan nimasi bilan farq qiladi?",
+    "options": [
+      "Kollagen tolalarining ko'pligi bilan",
+      "Minerallashuv darajasining yuqoriligi bilan",
+      "Mineral komponentning umuman yo'qligi bilan",
+      "Qalinligida odontoblast hujayralarining mavjudligi bilan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 248,
+    "question": "Ikkilamchi (fiziologik) dentin qachon hosil bo'la boshlaydi?",
+    "options": [
+      "Ildiz shakllanishi tugaganidan keyin",
+      "Faqat tish preparatsiyasidan keyin",
+      "Tish chiqishidan oldin",
+      "Faqat kariesga javoban"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 249,
+    "question": "Pulpaning qaysi zonasi odontoblastlar qavati ostida bevosita joylashgan?",
+    "options": [
+      "Predentin",
+      "Markaziy zona (pulpa o'zagi)",
+      "Hujayrasiz zona (Veyl zonasi)",
+      "Hujayralarga boy zona"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 250,
+    "question": "Hujayrali sement asosan qayerda joylashadi?",
+    "options": [
+      "Faqat ildizning vestibulyar yuzasida",
+      "Tish tojining yuzasida",
+      "Ildizning bo'yin uchdan bir qismida",
+      "Ildiz cho'qqisi uchdan birida va furkatsiyada"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 251,
+    "question": "FDI tizimi bo'yicha 36 kodi bilan qaysi tish belgilanadi?",
+    "options": [
+      "Pastki jag'ning o'ng birinchi oziq tishi",
+      "Pastki jag'ning chap birinchi oziq tishi",
+      "Pastki jag'ning chap ikkinchi sut oziq tishi",
+      "Yuqori jag'ning chap birinchi oziq tishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 252,
+    "question": "FDI tizimi bo'yicha yuqori jag'ning o'ng ikkinchi sut oziq tishi qanday belgilanadi?",
+    "options": [
+      "55",
+      "65",
+      "17",
+      "85"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 253,
+    "question": "Karabelli do'mboqchasi odatda yuqori birinchi oziq tishning qaysi do'mbog'ida joylashadi?",
+    "options": [
+      "Medial-lunj do'mbog'ida",
+      "Distal-tanglay do'mbog'ida",
+      "Medial-tanglay do'mbog'ida",
+      "Distal-lunj do'mbog'ida"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 254,
+    "question": "Pastki jag'ning birinchi oziq tishi odatda nechta do'mboq va ildizga ega?",
+    "options": [
+      "4 ta do'mboq va 1 ta ildiz",
+      "4 ta do'mboq va 3 ta ildiz",
+      "5 ta do'mboq va 2 ta ildiz",
+      "5 ta do'mboq va 3 ta ildiz"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 255,
+    "question": "Qaysi kichik oziq tish ko'pincha ikkita — lunj va tanglay ildiziga ega bo'ladi?",
+    "options": [
+      "Yuqori jag'ning birinchi kichik oziq tishi",
+      "Pastki jag'ning ikkinchi kichik oziq tishi",
+      "Pastki jag'ning birinchi kichik oziq tishi",
+      "Yuqori jag'ning ikkinchi kichik oziq tishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 256,
+    "question": "Stimullangan so'lak ajralishida so'lakning qaysi bufer tizimi asosiy rol o'ynaydi?",
+    "options": [
+      "Fosfat",
+      "Bikarbonat",
+      "Oqsil",
+      "Atsetat"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 257,
+    "question": "pH ning qaysi qiymatidan (kritik pH) pastda emal gidroksiapatitining erishi boshlanadi?",
+    "options": [
+      "Taxminan 6,8",
+      "Taxminan 4,0",
+      "Taxminan 5,5",
+      "Taxminan 7,4"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 258,
+    "question": "Stefan egri chizig'i nimani aks ettiradi?",
+    "options": [
+      "Sutka davomida so'lak ajralish tezligini",
+      "Uglevodlar iste'molidan keyin tish karashi pH ining o'zgarishini",
+      "So'lakdagi ftor konsentratsiyasining o'zgarishini",
+      "Karashdagi bakteriyalar o'sish dinamikasini"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 259,
+    "question": "Stimullanmagan so'lak ajralishining qanday tezligida giposalivatsiya tashxisi qo'yiladi?",
+    "options": [
+      "3 ml/min dan ko'p",
+      "1–2 ml/min",
+      "0,1 ml/min dan kam",
+      "0,3–0,5 ml/min"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 260,
+    "question": "Ftorid ionlari ishtirokida remineralizatsiyada emalda qaysi birikma hosil bo'ladi va yuqori kislotaga chidamlilikka ega?",
+    "options": [
+      "Oktakalsiy fosfat",
+      "Ftorapatit",
+      "Karbonatapatit",
+      "Natriy ftorid"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 261,
+    "question": "Engl bo'yicha okklyuziya anomaliyalari tasnifining asosiga qaysi mo'ljal qo'yilgan?",
+    "options": [
+      "Kurak tishlar ustma-ust tushish chuqurligi",
+      "Markaziy kurak tishlarning o'zaro munosabati",
+      "Uchinchi oziq tishlarning joylashuvi",
+      "Birinchi doimiy oziq tishlarning o'zaro munosabati"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 262,
+    "question": "Engl bo'yicha I sinfda yuqori birinchi oziq tishning medial-lunj do'mbog'i qayerda joylashadi?",
+    "options": [
+      "Pastki birinchi oziq tish lunj egatidan medialroqda",
+      "Pastki oziq tish distal-lunj do'mbog'ining uchida",
+      "Pastki birinchi oziq tish lunj egatidan distalroqda",
+      "Pastki birinchi oziq tishning lunj egatida"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 263,
+    "question": "Engl bo'yicha II sinf 2-kichik sinfi nima bilan tavsiflanadi?",
+    "options": [
+      "Oziq tishlarning distal munosabati va yuqori markaziy kurak tishlar retruziyasi",
+      "Oziq tishlarning mezial munosabati va kurak tishlarning teskari qoplanishi",
+      "Oziq tishlarning distal munosabati va yuqori kurak tishlar protruziyasi",
+      "Oziq tishlarning neytral munosabati va kurak tishlarning zich joylashuvi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 264,
+    "question": "Quyidagi prikus turlaridan qaysi biri fiziologik prikusga kiradi?",
+    "options": [
+      "Ochiq",
+      "Kesishgan",
+      "Chuqur jarohatlovchi",
+      "Ortognatik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 265,
+    "question": "Ortognatik prikusda me'yorda yuqori kurak tishlar pastkilarini vertikal bo'yicha qancha qoplaydi?",
+    "options": [
+      "Toj balandligining taxminan 1/2 qismi",
+      "Toj balandligining 1/3 qismidan ko'p emas",
+      "Qoplanish yo'q, uchma-uch kontakt",
+      "Toj balandligining taxminan 2/3 qismi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 266,
+    "question": "O'ng qo'l bilan ishlovchi shifokor (siferblat bo'yicha) qaysi zonada ishlaydi?",
+    "options": [
+      "Soat 12 dan 2 gacha",
+      "Soat 7 dan 12 gacha",
+      "Soat 2 dan 4 gacha",
+      "Soat 4 dan 7 gacha"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 267,
+    "question": "O'ng qo'l bilan ishlovchi shifokor bilan ishlaganda qaysi zona asboblarni uzatish zonasi hisoblanadi?",
+    "options": [
+      "Soat 4 dan 7 gacha",
+      "Soat 7 dan 12 gacha",
+      "Soat 12 dan 2 gacha",
+      "Soat 2 dan 4 gacha"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 268,
+    "question": "Turbinali uchlikda borning taxminiy aylanish tezligi qancha?",
+    "options": [
+      "20 000–40 000 ayl/min",
+      "300 000–400 000 ayl/min",
+      "5 000 ayl/min gacha",
+      "1 000 000 ayl/min dan ortiq"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 269,
+    "question": "Mikromotor uchun burchakli uchlikdagi qizil halqa nimani bildiradi?",
+    "options": [
+      "To'g'ridan-to'g'ri 1:1 uzatishni",
+      "Faqat professional gigiyena uchun uchlikni",
+      "Oshiruvchi uzatish nisbatini (tezlatuvchi)",
+      "Pasaytiruvchi uzatish nisbatini (reduktsion)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 270,
+    "question": "Yuqori hajmli aspirator (changyutgich) so'lak so'rg'ichdan nimasi bilan farq qiladi?",
+    "options": [
+      "Qabuldan keyin dezinfeksiyani talab qilmaydi",
+      "Faqat paxta valiklari bilan birga ishlaydi",
+      "Faqat til ostidagi so'lakni chiqaradi",
+      "Aerozol va katta hajmdagi suyuqlikni samarali chiqaradi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 271,
+    "question": "JSST (CPI) parodontal zondi qanday xususiyatga ega?",
+    "options": [
+      "Uchida diametri 0,5 mm li sharcha bor",
+      "Ishchi qismi o'roqsimon egilgan",
+      "Ishchi qismida kesuvchi qirra bor",
+      "Fissuralarni zondlash uchun o'tkir uchi bor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 272,
+    "question": "Ko'rik vaqtida stomatologik ko'zgu qanday vazifalarni bajaradi?",
+    "options": [
+      "Karashni ketkazish, polirovka va milkni retraksiya qilish",
+      "Bilvosita ko'rish, yoritish va yumshoq to'qimalarni chetga surish",
+      "Fissuralarni zondlash va qimirlashni aniqlash",
+      "Cho'ntaklar chuqurligini o'lchash va perkussiya"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 273,
+    "question": "Nima uchun boshlang'ich karies o'chog'iga o'tkir zond bilan kuchli bosish tavsiya etilmaydi?",
+    "options": [
+      "Bu pulpadan qon ketishiga sabab bo'ladi",
+      "Bu emalning bo'yalishiga olib keladi",
+      "Emalning yuza qavatini buzib, bo'shliq hosil qilish mumkin",
+      "Zond tez o'tmaslashib yaroqsiz bo'lib qoladi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 274,
+    "question": "Tishning og'riqli vertikal perkussiyasi nimadan dalolat beradi?",
+    "options": [
+      "Dentin giperesteziyasidan",
+      "Milk usti tish toshi mavjudligidan",
+      "Periodontdagi yallig'lanishdan",
+      "Emalning boshlang'ich kariesidan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 275,
+    "question": "Og'iz bo'shlig'ini ko'rikdan o'tkazishda stomatologik pinset nima uchun ishlatiladi?",
+    "options": [
+      "Karies bo'shliqlarini preparatsiya qilish uchun",
+      "Tishlar qimirlashini aniqlash va mayda materiallarni uzatish uchun",
+      "Fissuralar va karies bo'shliqlarini zondlash uchun",
+      "Parodontal cho'ntaklar chuqurligini o'lchash uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 276,
+    "question": "ISO standarti bo'yicha 25-raqamli endodontik asbobga dastaning qaysi rangi mos keladi?",
+    "options": [
+      "Yashil",
+      "Qizil",
+      "Sariq",
+      "Ko'k"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 277,
+    "question": "ISO standarti bo'yicha endodontik asbobning raqami nimani bildiradi?",
+    "options": [
+      "Ishchi qismning konusligini foizlarda",
+      "Ishchi qism uchining diametrini millimetrning yuzdan bir ulushlarida",
+      "Ishchi qismning uzunligini millimetrlarda",
+      "Ishchi qism asosidagi diametrni millimetrning o'ndan bir ulushlarida"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 278,
+    "question": "H-fayl (Xedstryom fayli) K-fayldan nimasi bilan farq qiladi?",
+    "options": [
+      "Faqat aylantiruvchi harakatlar bilan ishlaydi",
+      "Tortib chiqarishda kesadi, aylantirish sinish xavfini tug'diradi",
+      "Kvadrat kesimga ega va eng kam agressiv hisoblanadi",
+      "Faqat pulpa ekstirpatsiyasi uchun mo'ljallangan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 279,
+    "question": "Bo'shliqda amalgamani zichlash (kondensatsiya qilish) uchun qaysi asbob qo'llaniladi?",
+    "options": [
+      "Gladilka",
+      "Amalgamtreger",
+      "Ekskavator",
+      "Shtopfer (kondensor)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 280,
+    "question": "Toflmayer matritsa ushlagichi ponachalar bilan birga nima uchun qo'llaniladi?",
+    "options": [
+      "Tishni so'lakdan izolyatsiya qilish uchun",
+      "Qolip olishda milk retraksiyasi uchun",
+      "Kofferdam ro'molchasini mahkamlash uchun",
+      "II sinf bo'shliqlarida kontakt yuzani tiklash uchun"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 281,
+    "question": "O'ng va chap yuqori oziq tishlarni olish uchun qisqichlar qanday farqlanadi?",
+    "options": [
+      "Dastalarning uzunligi va egilishi bo'yicha",
+      "Qisqich qulfining kengligi bo'yicha",
+      "Lunjga qaragan jag'chadagi tikan bo'yicha",
+      "Dastalardagi rangli belgilar bo'yicha"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 282,
+    "question": "Jag'chalari yaqinlashadigan nayzasimon qisqichlar qaysi tishlarni (ildizlarni) olish uchun mo'ljallangan?",
+    "options": [
+      "Pastki jag' oziq tishlari",
+      "Pastki jag' qoziq tishlari",
+      "Pastki jag' kurak tishlari",
+      "Yuqori jag' tishlarining ildizlari"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 283,
+    "question": "To'g'ri elevator nima uchun mo'ljallangan?",
+    "options": [
+      "Shilliq-suyak usti qopqog'ini ko'chirish uchun",
+      "Suyak to'qimasining o'tkir chetlarini kesib olish uchun",
+      "Ildiz va tishlarni richagsimon harakat bilan chiqarish uchun",
+      "Tish olingandan keyin katakni qirish uchun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 284,
+    "question": "Individual qolip qoshig'i standart qoshiqdan nimasi bilan farq qiladi?",
+    "options": [
+      "Barcha bemorlar uchun universal o'lchamga ega",
+      "Faqat metalldan tayyorlanadi",
+      "Muayyan bemorning modeli bo'yicha tayyorlanadi",
+      "Faqat alginat massalar bilan qo'llaniladi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 285,
+    "question": "Ortopedik stomatologiyada yuz yoyi nima uchun qo'llaniladi?",
+    "options": [
+      "Yuzning pastki uchdan bir qismi balandligini o'lchash uchun",
+      "Yuqori jag' holatini artikulyatorga o'tkazish uchun",
+      "Og'izda qolip qoshig'ini mahkamlash uchun",
+      "Suratga olishda lablarni retraksiya qilish uchun"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 286,
+    "question": "JSST tavsiyasiga ko'ra qo'llarni spirtli antiseptik bilan gigiyenik ishlov berish davomiyligi qancha?",
+    "options": [
+      "5 soniya",
+      "20–30 soniya",
+      "2–3 daqiqa",
+      "10 daqiqa"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 287,
+    "question": "Qabuldan keyin shaxsiy himoya vositalarining qaysi elementi birinchi bo'lib yechiladi?",
+    "options": [
+      "Qo'lqoplar",
+      "Qalpoqcha",
+      "Niqob",
+      "Himoya ko'zoynagi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 288,
+    "question": "Ko'p marta ishlatiladigan stomatologik asboblarga ishlov berishning to'g'ri ketma-ketligi qanday?",
+    "options": [
+      "Sterilizatsiya, dezinfeksiya, sterilizatsiyadan oldingi tozalash",
+      "Dezinfeksiya, sterilizatsiya, sterilizatsiyadan oldingi tozalash",
+      "Sterilizatsiyadan oldingi tozalash, sterilizatsiya, dezinfeksiya",
+      "Dezinfeksiya, sterilizatsiyadan oldingi tozalash, sterilizatsiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 289,
+    "question": "Azopiram sinamasi nima uchun o'tkaziladi?",
+    "options": [
+      "Tozalashdan keyin qon qoldiqlarini nazorat qilish uchun",
+      "Yuvuvchi vosita qoldiqlarini nazorat qilish uchun",
+      "Sterilizatsiya samaradorligini nazorat qilish uchun",
+      "Dezinfeksiyalovchi eritma konsentratsiyasini aniqlash uchun"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 290,
+    "question": "Bug' bilan sterilizatsiyani nazorat qilish uchun biologik indikatorlarda qaysi mikroorganizm sporalaridan foydalaniladi?",
+    "options": [
+      "Bacillus atrophaeus",
+      "Geobacillus stearothermophilus",
+      "Staphylococcus epidermidis",
+      "Clostridium perfringens"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 291,
+    "question": "«Stomatologik bemorning tibbiy kartasi» hisob shakli qaysi raqam bilan tasdiqlangan?",
+    "options": [
+      "003/u-shakl",
+      "025/u-shakl",
+      "037/u-shakl",
+      "043/u-shakl"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 292,
+    "question": "Tibbiy kartadagi tish formulasida qaysi belgi periodontitga mos keladi?",
+    "options": [
+      "Pt",
+      "C",
+      "P",
+      "R"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 293,
+    "question": "Stomatologik bemorning tibbiy kartasining qaysi bo'limida har bir tashrifda o'tkazilgan davolash haqidagi yozuvlar qayd etiladi?",
+    "options": [
+      "Davolash kundaligida",
+      "Kasallik anamnezida",
+      "O'tkazilgan kasalliklar bo'limida",
+      "Tashqi ko'rik bo'limida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 294,
+    "question": "Bemor tavsiya etilgan davolashdan bosh tortmoqda. Shifokor qanday yo'l tutishi kerak?",
+    "options": [
+      "Oqibatlarini tushuntirib, yozma rad etishni rasmiylashtirishi",
+      "Bemor roziligisiz davolashni o'tkazishi",
+      "Kartaga yozmasdan qabulni to'xtatishi",
+      "Roziligisiz tashxisni qarindoshlariga xabar qilishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 295,
+    "question": "Bemor boshqa shifokor qo'ygan plombaning sifatsizligidan shikoyat qilmoqda. Deontologiya tamoyillariga ko'ra qanday yo'l tutish kerak?",
+    "options": [
+      "Hamkasbni qoralamasdan vaziyatga xolis baho berish",
+      "Bemor oldida hamkasbning ishini keskin qoralash",
+      "Bemorga darhol sudga murojaat qilishni maslahat berish",
+      "Ushbu tishni ko'rikdan o'tkazishdan bosh tortish"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 296,
+    "question": "E. N'yubrun Keys triadasiga qaysi omilni qo'shib, kariesning to'rt omilli modelini shakllantirgan?",
+    "options": [
+      "Ftoridlar",
+      "So'lak",
+      "Vaqt",
+      "Irsiyat"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 297,
+    "question": "Tish karashining ekologik gipotezasi (P. Marsh) mohiyati nimada?",
+    "options": [
+      "Karies pulpa trofikasining buzilishi natijasida rivojlanadi",
+      "pH ning tez-tez pasayishi mikroflorani kislota hosil qiluvchi turlar tomon siljitadi",
+      "Karies tarkibidan qat'i nazar faqat karash miqdori bilan belgilanadi",
+      "Kariesni mikroorganizmlarning bitta o'ziga xos turi chaqiradi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 298,
+    "question": "Kariesogenezda laktobakteriyalar qanday rol o'ynaydi?",
+    "options": [
+      "Emalning silliq yuzalarida kariesni boshlab beradi",
+      "Dentinda karies rivojlanishida (zo'rayishida) ishtirok etadi",
+      "Tish karashidagi kislotalarni neytrallaydi",
+      "Asosan ildiz kariesini chaqiradi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 299,
+    "question": "Dentin kariesining qaysi zonasi himoya reaksiyasi sifatida dentin naychalarining minerallar bilan bitib qolishi hisobiga hosil bo'ladi?",
+    "options": [
+      "Shaffof (sklerozlangan) dentin",
+      "Yemirilish zonasi",
+      "Demineralizatsiya zonasi",
+      "Bakterial invaziya zonasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 300,
+    "question": "Nima uchun ildiz kariesi emal kariesiga qaraganda yuqoriroq kritik pH da rivojlanadi?",
+    "options": [
+      "Sementda ftorapatit ko'proq bo'ladi",
+      "Ildiz so'lak bilan yuvilmaydi",
+      "Ildiz sohasida tish karashi hosil bo'lmaydi",
+      "Ildiz sementi va dentini kamroq minerallashgan"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 301,
+    "question": "Talaba 1728-yilda «Le Chirurgien Dentiste» risolasini nashr etgan, tishlarni davolash haqidagi bilimlarni tizimlashtirgan va stomatologiyani mustaqil kasb sifatida ajratgan olim haqida ma'ruza tayyorlamoqda. Gap kim haqida bormoqda?",
+    "options": [
+      "Pyer Foshar",
+      "Grin Vardiman Blek",
+      "Xoras Uells",
+      "Ambruaz Pare"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 302,
+    "question": "1844-yilda amerikalik stomatolog tish sug'urishda og'riqsizlantirish uchun azot oksidini birinchi marta o'zida sinab qo'llagan. Ushbu olimning stomatologiya tarixidagi hissasi qaysi?",
+    "options": [
+      "Vilgelm Rentgen — X-nurlarining kashf etilishi",
+      "Xoras Uells — ingalyatsion og'riqsizlantirishning boshlanishi",
+      "Pyer Foshar — stomatologiya bo'yicha birinchi kitob",
+      "Uilyam Morton — mahalliy anesteziyaning kashf etilishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 303,
+    "question": "Bemorga tishning nishonli rentgenografiyasi buyurildi. Talabadan ushbu tashxis usulini imkonsiz qiladigan kashfiyot muallifi va yilini aytish so'raldi. Qaysi javob to'g'ri?",
+    "options": [
+      "Pyer Foshar, 1728-yil",
+      "Xoras Uells, 1844-yil",
+      "Maykl Buonokore, 1955-yil",
+      "Vilgelm Konrad Rentgen, 1895-yil"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 304,
+    "question": "Zamonaviy kompozit restavratsiya kislota bilan ishlov berilgan emalga mikromexanik retensiya hisobiga ushlanadi. Emalni kislota bilan ishlov berish (travlenie) usulini 1955-yilda kim taklif qilgan?",
+    "options": [
+      "Grin Vardiman Blek",
+      "Rafael Bouen",
+      "Maykl Buonokore",
+      "Alan Uilson"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 305,
+    "question": "O'qituvchi talabalarga karioz bo'shliqlarning besh sinfga bo'linishini va «oldini olish uchun kengaytirish» (extension for prevention) tamoyilini ko'rsatmoqda. Ikkala qoida ham qaysi olimga tegishli?",
+    "options": [
+      "E. Englga",
+      "P. Fosharga",
+      "V.D. Millerga",
+      "G.V. Blekka"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 306,
+    "question": "13 yoshli bemor qiz old qismdagi tishlarning zich (tartibsiz) joylashuvidan shikoyat qilmoqda; karioz bo'shliqlar yo'q. Uni stomatologiyaning qaysi yo'nalishi mutaxassisiga yo'naltirish kerak?",
+    "options": [
+      "Yuz-jag' jarrohiga",
+      "Ortodontga",
+      "Endodontistga",
+      "Parodontologga"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 307,
+    "question": "35 yoshli bemorga murakkab anatomiyali molyar tishning ildiz kanallarini davolash ko'rsatilgan. Stomatologiyaning qaysi yo'nalishi pulpa va periapikal to'qimalar kasalliklarini tashxislash va davolashga ixtisoslashgan?",
+    "options": [
+      "Bolalar stomatologiyasi",
+      "Ortopedik stomatologiya",
+      "Parodontologiya",
+      "Endodontiya"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 308,
+    "question": "Shifokor tibbiy kartadagi avval yozilgan yozuvda xatoni payqadi. Karta yuridik hujjat ekanini hisobga olib, uni qanday to'g'ri tuzatish kerak?",
+    "options": [
+      "Korrektor bilan bo'yab, ustidan to'g'ri matnni yozish",
+      "Matn o'qilishi uchun bir chiziq bilan o'chirish, sana va imzo qo'yish",
+      "Yozuvni o'chirg'ich bilan o'chirib, tuzatilgan variantni kiritish",
+      "Varaqni yirtib, butun yozuvni toza varaqqa qayta yozish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 309,
+    "question": "Bemor boshqa klinikada hamkasb tomonidan qo'yilgan sifatsiz plomba bilan yangi shifokorga keldi va «Kim bunchalik yomon davolagan?» deb so'radi. Shifokorning qaysi xatti-harakati deontologiya tamoyillariga mos keladi?",
+    "options": [
+      "Bemorga avvalgi shifokor ustidan shikoyat qilishni maslahat berish",
+      "Bemorga avvalgi shifokor qanday xatolarga yo'l qo'yganini batafsil tushuntirish",
+      "Bemor avvalgi shifokorga qaytmaguncha davolashdan bosh tortish",
+      "Bemor oldida hamkasbni qoralamasdan tish holatini xolis baholash"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 310,
+    "question": "28 yoshli bemorga loskut kesish va osteotomiya bilan retensiyalangan pastki uchinchi molyarni olib tashlash kerak. Bunday aralashuvni qaysi yo'nalish mutaxassisi bajaradi?",
+    "options": [
+      "Ortodont-stomatolog",
+      "Ortoped-stomatolog",
+      "Jarroh-stomatolog",
+      "Terapevt-stomatolog"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 311,
+    "question": "20 yoshli bemorning og'iz dahlizini ko'rikdan o'tkazishda talaba yuqori ikkinchi molyar ro'parasida lunj shilliq qavatida so'rg'ichcha aniqladi. Bu yerda qaysi bezning yo'li ochiladi?",
+    "options": [
+      "Til osti so'lak bezining",
+      "Kichik lunj so'lak bezlarining",
+      "Quloq oldi so'lak bezining",
+      "Jag' osti so'lak bezining"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 312,
+    "question": "Bemorda emal sinib tushgandan keyin sovuq va shirinlikka og'riq bilan javob beradigan sarg'ish to'qima ochilib qoldi. Qaysi to'qima ochilgan va uning sezuvchanligi nima bilan bog'liq?",
+    "options": [
+      "Dentin — odontoblast o'simtalari bo'lgan dentin naychalarining mavjudligi",
+      "Sement — lakunalarda sementotsit hujayralarining mavjudligi",
+      "Emal — organik matriksning yuqori miqdori",
+      "Pulpa — hujayralararo moddada nerv uchlarining mavjudligi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 313,
+    "question": "Tishni ushlab turuvchi apparat sxemasida talaba bir tomondan Sharpey tolalari kirib boradigan, ikkinchi tomondan ildizni qoplaydigan tuzilmani ko'rsatishi kerak. Bu qaysi to'qima?",
+    "options": [
+      "Alveola suyak usti pardasi",
+      "Ildiz dentini",
+      "Ildiz sementi",
+      "Bo'yin sohasidagi emal"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 314,
+    "question": "22 yoshli bemorda parodontal zond bilan milk egatini zondlashda chuqurlik 2 mm, qon ketish yo'q, milk och-pushti va zich. Bu topilmani qanday baholash kerak?",
+    "options": [
+      "Parodontal cho'ntak",
+      "Soxta (milk) cho'ntagi",
+      "Milk retsessiyasi",
+      "Me'yoriy milk egati"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 315,
+    "question": "Tishning bo'ylama shlifida talaba toj va ildiz bo'shliqlarini to'ldiradigan, qon tomirlari va nervlarni saqlaydigan hamda periferiyasi odontoblastlar bilan qoplangan to'qimani ko'rsatishi kerak. Bu qaysi to'qima?",
+    "options": [
+      "Hujayrali sement",
+      "Tish pulpasi",
+      "Periodont",
+      "Birlamchi dentin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 316,
+    "question": "Yuqori jag' o'ng tomonidagi doimiy tish ikki do'mboqchaga (lunj do'mboqchasi tanglay do'mboqchasidan katta) va ikki ildizga — lunj va tanglay ildizlariga ega. Bu tish FDI tizimida qanday yoziladi?",
+    "options": [
+      "14",
+      "44",
+      "15",
+      "24"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 317,
+    "question": "5 yoshli bolada pastki jag'ning chap tomonida sut tishlari qatoridagi oxirgi tishda karies bor. Bu tish FDI tizimida qanday to'g'ri yoziladi?",
+    "options": [
+      "36",
+      "85",
+      "75",
+      "65"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 318,
+    "question": "Markaziy okklyuziya holatidagi modelni o'rganishda yuqori birinchi molyarning medial-lunj do'mboqchasi pastki birinchi molyarning lunj egatida joylashgan. Bu Engl bo'yicha molyarlarning qaysi nisbatini bildiradi?",
+    "options": [
+      "I sinf",
+      "III sinf",
+      "II sinf, 2-kichik sinf",
+      "II sinf"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 319,
+    "question": "Yuqori jag' chap tomonidagi doimiy tish to'rtta do'mboqcha, uchta ildiz (ikkita lunj va bitta tanglay) va medial-tanglay yuzasida qo'shimcha Karabelli do'mboqchasiga ega. FDI bo'yicha u qanday yoziladi?",
+    "options": [
+      "36",
+      "27",
+      "26",
+      "16"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 320,
+    "question": "Pastki jag' o'ng tomonidagi doimiy tish beshta do'mboqcha (uchta lunj va ikkita til) va ikkita ildizga — medial va distal ildizlarga ega. Bu tish FDI tizimida qanday yoziladi?",
+    "options": [
+      "36",
+      "47",
+      "16",
+      "46"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 321,
+    "question": "Shirinlik iste'mol qilgandan bir necha daqiqa o'tib bemorda tish karashi pH ko'rsatkichi 5,0 gacha tushdi va taxminan 20 daqiqa shunday saqlandi. Bu davrda emalda qanday jarayon kechadi?",
+    "options": [
+      "Demineralizatsiya, chunki pH taxminan 5,5 kritik darajadan past",
+      "Emal yuzasida orttirilgan pellikulaning shakllanishi",
+      "Emal gidroksiapatitidan ftorapatit hosil bo'lishi",
+      "Karash tarkibidagi kalsiy va fosfat ionlari hisobiga remineralizatsiya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 322,
+    "question": "Bemor tishlarini kuniga ikki marta sinchiklab tozalaydi, lekin butun ish kuni davomida oz-ozdan shirin choy ichadi. Bir yil ichida unda bir nechta yangi karioz o'choqlar paydo bo'ldi. Bu yerda kariesning qaysi etiologik omili yetakchi?",
+    "options": [
+      "So'lak ajralishining yuqori tezligi",
+      "Emalning genetik jihatdan pasaygan chidamliligi",
+      "Uglevodlarning tez-tez tushishi (substrat va vaqt)",
+      "Tish rivojlanishi davridagi yetarli bo'lmagan mineralizatsiya"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 323,
+    "question": "50 yoshli bemor ayolda bosh va bo'yin sohasiga nur terapiyasidan so'ng og'izda kuchli quruqlik rivojlandi va yarim yil ichida ko'plab bo'yin karioz zararlanishlari paydo bo'ldi. Kariesning keskin ko'payishi nima bilan izohlanadi?",
+    "options": [
+      "Nurlanish ta'sirida emalning giperminerallashuvi",
+      "So'lakning tozalovchi va bufer funksiyasining pasayishi",
+      "Orttirilgan pellikula hosil bo'lishining ko'payishi",
+      "So'lakda ftoridlar konsentratsiyasining oshishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 324,
+    "question": "Bemordagi karioz zararlanishni tekshirishda bakteriolog emal kariesining boshlanishida bir tur, chuqur dentindagi kariesning rivojlanishida esa boshqa tur yetakchi rol o'ynashini qayd etadi. Qaysi mikroorganizmlar juftligi ushbu tavsifga mos keladi?",
+    "options": [
+      "Porphyromonas gingivalis — boshlanish, Candida albicans — rivojlanish",
+      "Staphylococcus aureus — boshlanish, Actinomyces spp. — rivojlanish",
+      "Streptococcus mutans — boshlanish, Lactobacillus spp. — rivojlanish",
+      "Lactobacillus spp. — boshlanish, Streptococcus mutans — rivojlanish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 325,
+    "question": "Shakarsiz saqich chaynaganda bemorda so'lak ajralish tezligi oshdi va ovqatdan keyin karash pH ko'rsatkichi neytral darajaga tezroq qaytdi. Bu ta'sirni birinchi navbatda so'lakning qaysi bufer tizimi ta'minladi?",
+    "options": [
+      "Oqsil",
+      "Fosfat",
+      "Bikarbonat",
+      "Ammiak"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 326,
+    "question": "O'naqay stomatolog ish vaqtida doimo bemor boshi atrofidagi siferblat bo'yicha «soat 3» holatida o'tirib, assistentga xalaqit bermoqda. O'naqay operatorning ish zonasi qayerda bo'lishi kerak?",
+    "options": [
+      "Taxminan soat 7 dan 12 gacha bo'lgan sektorda",
+      "Qat'iy ravishda bemor oyog'i tomonida soat 6 holatida",
+      "Taxminan soat 12 dan 2 gacha bo'lgan sektorda",
+      "Taxminan soat 2 dan 4 gacha bo'lgan sektorda"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 327,
+    "question": "5 yillik ishdan so'ng stomatologda bo'yin va bel og'riqlari paydo bo'ldi. Kuzatuv shuni ko'rsatdiki: u boshini oldinga egib o'tiradi, gavdasini buradi va tirsaklarini yelkadan baland ko'taradi. Operatorning qaysi o'tirishi ergonomik hisoblanadi?",
+    "options": [
+      "Orqa tik, sonlar polga parallel, tirsaklar gavdaga yaqin, bilaklar gorizontalga yaqin",
+      "Orqa oldinga egilgan, sonlar tizzadan past, tirsaklar yon tomonga uzoqlashgan",
+      "Gavda bemorga burilgan, bosh 45° oldinga egilgan, tirsaklar yelkadan baland",
+      "Bir oyoqqa tayanib va gavdani bemorga egib tik turgan holda ishlash"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 328,
+    "question": "Tish sug'urilgandan so'ng qon bilan aloqada bo'lgan va yumshoq to'qimalarga kirgan qisqichlarni keyingi bemor uchun tayyorlash kerak. Ular Spolding bo'yicha qaysi toifaga kiradi va qanday ishlov berish majburiy?",
+    "options": [
+      "Yarim kritik — yuqori darajali dezinfeksiya",
+      "Nokritik — oqar suv bilan yuvish",
+      "Kritik — sterilizatsiya",
+      "Nokritik — past darajali dezinfeksiya"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 329,
+    "question": "Assistent qabuldan so'ng turbina uchligini dezinfektantli salfetka bilan artdi va keyingi bemor uchun o'rnatdi. Uning harakatlarini qanday baholash kerak?",
+    "options": [
+      "Agar uchlik suv bilan sovutishsiz ishlatilgan bo'lsa, to'g'ri",
+      "To'g'ri: uchlik nokritik buyumlarga kiradi",
+      "Xato: uchlik har bir bemordan keyin tozalanib, bug' bilan sterillanishi kerak",
+      "Xato: uchlikni faqat 5 daqiqa suvga botirib qo'yish kerak"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 330,
+    "question": "Ish vaqtida talaba ishlatilgan igna bilan barmog'ini teshib oldi, qo'lqop orqali qon chiqdi. Qaysi taktika infeksion nazorat qoidalariga mos keladi?",
+    "options": [
+      "Qo'lqopni yechmasdan qabulni davom ettirish va barmoqqa ish oxirida ishlov berish",
+      "Teshilgan joydan yuqoriga jgut qo'yish va yarani kislota bilan kuydirish",
+      "Qo'lqopni yechib, yarani suv va sovun bilan yuvish va postkontakt tekshiruv uchun jarohat haqida xabar berish",
+      "Yaradagi qonni og'iz bilan so'rib olish va leykoplastir bilan yopish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 331,
+    "question": "Qo'l kesuvchi asbobining dastasiga Blek formulasi «10-7-14» o'yib yozilgan. Ushbu formulaning birinchi soni nimani bildiradi?",
+    "options": [
+      "Ishchi qism burchagini aylananing yuzdan bir ulushlarida",
+      "To'plamdagi asbobning tartib raqamini",
+      "Ishchi qism kengligini millimetrning o'ndan bir ulushlarida",
+      "Ishchi qism uzunligini millimetrlarda"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 332,
+    "question": "Talaba ko'plab qo'l asboblarining bo'yni (shank) nima uchun bir necha marta egilgan (kontr-burchakli) ekanini so'ramoqda. Qaysi tushuntirish to'g'ri?",
+    "options": [
+      "Bu barcha tish guruhlarida ishlash uchun asbob uzunligini oshiradi",
+      "Bu asbobni mexanik uchlikda ishlatishga imkon beradi",
+      "Bu ishchi qismni dasta o'qiga yaqinlashtiradi va asbob muvozanatini ta'minlaydi",
+      "Bu sterillashni osonlashtirish uchun asbob massasini kamaytiradi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 333,
+    "question": "Mashg'ulotda talabaga jag'lari dastalariga to'g'ri burchak ostida joylashgan (tumshuqsimon) qisqichlar berildi. Bunday qisqichlar qaysi tishlarni sug'urish uchun mo'ljallangan?",
+    "options": [
+      "Pastki jag' tishlarini",
+      "Yuqori jag' kurak tishlarini",
+      "Yuqori jag' tishlarining ildizlarini",
+      "Yuqori jag' molyarlarini"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 334,
+    "question": "Ortoped yuqori jag'dan qolip olish uchun alginat qolip materialini qorishi kerak. Qorish uchun qaysi asboblar to'plamini tanlash lozim?",
+    "options": [
+      "Qog'oz blok va plastik silliqlagich",
+      "Rezina kolba va keng shpatel",
+      "Qalin shisha va sement uchun ingichka metall shpatel",
+      "Metall hovoncha va dastasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 335,
+    "question": "Talaba katalog tuzib, emal boltachasi, ketmoncha, iskana va qoshiqsimon ekskavatorni bitta guruhga birlashtirmoqda. Ushbu to'plam asboblarning qaysi guruhiga mos keladi?",
+    "options": [
+      "Qo'l plombalash (kesmaydigan) asboblari",
+      "Endodontik asboblar",
+      "Diagnostik asboblar",
+      "Qo'l kesuvchi asboblar"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 336,
+    "question": "Ildiz kanalini kengaytirish vaqtida talaba ISO № 20 fayli (sariq belgili) bilan ishni tugatdi. ISO standarti bo'yicha keyingi fayl va uning rangli belgisi qaysi?",
+    "options": [
+      "№ 25, qizil",
+      "№ 30, qizil",
+      "№ 30, yashil",
+      "№ 25, ko'k"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 337,
+    "question": "Talaba ildiz kanaliga H-faylni (Hedström) kiritdi va uni K-fayl kabi yarim aylanaga burashni boshladi. Uning harakatlarini qanday baholash kerak?",
+    "options": [
+      "Xato: H-fayl faqat kanalni plombalash uchun ishlatiladi",
+      "To'g'ri: H-fayl soat mili bo'yicha aylanma harakatlar uchun mo'ljallangan",
+      "Xato: H-fayl faqat tortish harakatida kesadi, burash uning sinishiga olib keladi",
+      "To'g'ri: H-fayl bilan pulpa shu tarzda butunlay olib tashlanadi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 338,
+    "question": "Bemor shifokorga tibbiy ko'rsatmasiz kasallik varaqasini rasmiylashtirish uchun haq taklif qilmoqda. Qanday yo'l tutish kerak?",
+    "options": [
+      "Qarorni assistentga topshirish",
+      "Rad etish, chunki bu qonun va kasb etikasining buzilishi",
+      "Doimiy bemor bo'lsa, rozi bo'lish",
+      "Hujjatni bir kunga rasmiylashtirish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 339,
+    "question": "Stomatolog surunkali charchoq, asabiylik va bemorlarga befarqlikni sezmoqda. Qaysi holat haqida gap bormoqda?",
+    "options": [
+      "Ishga normal moslashuv",
+      "Yuqori motivatsiya",
+      "Kasbiy \"yonib ketish\" sindromi",
+      "Kasbiy o'sish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 340,
+    "question": "Bir ildizli tish kanaliga mexanik ishlov berishdan oldin undan pulpani butunlay olib tashlash kerak. Aynan shu vazifa uchun qaysi endodontik asbob mo'ljallangan?",
+    "options": [
+      "Pulpoekstraktor (barbed broach)",
+      "Miller ildiz ignasi",
+      "Guttapercha uchun spreder",
+      "Kanal to'ldirgich (lentulo)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 341,
+    "question": "XVI asr jarrohi, tish davolash bo'yicha asarlar muallifi, tanglay nuqsonlarini yopish uchun obturatorlarni taklif qilgan. Bu kim?",
+    "options": [
+      "Chapin Xarris",
+      "Pyer Foshar",
+      "Uilyam Morton",
+      "Ambruaz Pare"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 342,
+    "question": "1884-yilda avstriyalik oftalmolog mahalliy og'riqsizlantirish uchun birinchi bo'lib kokainni qo'llagan, tez orada stomatologlar ham undan foydalangan. Bu kim?",
+    "options": [
+      "Xoras Uells",
+      "Alfred Eynxorn",
+      "Karl Koller",
+      "Jozef Lister"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 343,
+    "question": "Bitiruvchi bolalarda tishlar joylashuvi va tishlov anomaliyalarini breket-tizimlar yordamida tuzatmoqchi. U qaysi mutaxassislikni tanlashi kerak?",
+    "options": [
+      "Ortodontiya",
+      "Yuz-jag' jarrohligi",
+      "Parodontologiya",
+      "Endodontiya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 344,
+    "question": "Bemorda bir vaqtning o'zida karies, parodont yallig'lanishi va bir nechta tish yo'qligi bor. Davolashga qanday yondashuv to'g'ri?",
+    "options": [
+      "Darhol protezlar tayyorlash",
+      "Barcha zararlangan tishlarni olib tashlash",
+      "Yagona reja asosida terapevt, parodontolog va ortoped ishtirokidagi kompleks yondashuv",
+      "Faqat bemor shikoyat qilgan narsani davolash"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 345,
+    "question": "Tilni ko'rikdan o'tkazishda talaba uchida va yon yuzalarida eng ko'p bo'lgan qizil nuqtalarni ko'rmoqda. Bular qaysi so'rg'ichlar?",
+    "options": [
+      "Ipsimon",
+      "Qo'ziqorinsimon",
+      "Bargsimon",
+      "Novsimon"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 346,
+    "question": "Qattiq tanglayni ko'rikdan o'tkazishda oldingi qismida shilliq qavatning ko'ndalang burmalari ko'rinadi. Ular qanday ataladi?",
+    "options": [
+      "Tanglay ravoqlari",
+      "Ko'ndalang tanglay burmalari",
+      "Kesuv so'rg'ichi",
+      "Tanglay choki"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 347,
+    "question": "Til ko'tarilganda uning pastki yuzasini og'iz tubi bilan tutashtiruvchi shilliq burma ko'rinadi; u kalta va til harakatini cheklaydi. Bu tuzilma qanday ataladi?",
+    "options": [
+      "Til yuganchasi",
+      "Til osti so'rg'ichi",
+      "Til osti burmasi",
+      "Hoshiyali burma"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 348,
+    "question": "Tish shlifida emal va dentin chegarasi festonsimon ko'rinishga ega. Bunday shaklning ahamiyati nimada?",
+    "options": [
+      "Emal va dentin birikishining yuzasi va mustahkamligini oshiradi",
+      "Patologiyadan dalolat beradi",
+      "Emalning oziqlanishini ta'minlaydi",
+      "Kariesning kirib borishini osonlashtiradi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 349,
+    "question": "Keksa bemorning rentgenogrammasida tish bo'shlig'i va ildiz kanallari ancha torayganligi ko'rinadi. Bu nima bilan izohlanadi?",
+    "options": [
+      "Yosh o'tishi bilan ikkilamchi dentin to'planishi",
+      "Ildiz rezorbsiyasi",
+      "Emal o'sishi",
+      "Sement giperplaziyasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 350,
+    "question": "Nima uchun sog'lom tish ozgina fiziologik qimirlashga ega?",
+    "options": [
+      "Alveolyar suyakning harakatchanligi sababli",
+      "Periodont tolalarining elastikligi tufayli",
+      "Ildizning suyak bilan bog'lanmagani sababli",
+      "Dentinning yumshoqligi sababli"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 351,
+    "question": "8 yoshli bolada doimiy kesuv tishlar va birinchi molyarlar chiqqan, qolganlari vaqtinchalik. FDI bo'yicha pastki jag' o'ng tomon vaqtinchalik qoziq tishi qanday belgilanadi?",
+    "options": [
+      "43",
+      "83",
+      "73",
+      "53"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 352,
+    "question": "FDI tish formulasida talaba 48-tishni yozdi. Bu qaysi tish va uning tez-tez uchraydigan xususiyati qanday?",
+    "options": [
+      "Pastki jag' o'ng tomon uchinchi molyari, ko'pincha retensiyalangan",
+      "Vaqtinchalik molyar, erta tushadi",
+      "Pastki jag' o'ng tomon ikkinchi premolyari, bir ildizli",
+      "Yuqori jag' chap tomon birinchi molyari, uchta ildizli"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 353,
+    "question": "9 yoshli bemorning kesuv tishi qirrasida uchta do'mboqcha (mamelonlar) ko'rinadi. Bu nimadan dalolat beradi?",
+    "options": [
+      "Bu karies belgisi",
+      "Bu emal gipoplaziyasi belgisi",
+      "Tish yaqinda chiqqan; mamelonlar yosh bilan yemiriladi",
+      "Bu davolashni talab qiladigan shakl anomaliyasi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 354,
+    "question": "Bemor antidepressantlar qabul qiladi, og'iz qurishidan shikoyat qiladi va unda ko'plab karies paydo bo'lgan. Mexanizmi qanday?",
+    "options": [
+      "Dorilar emalni bevosita eritadi",
+      "So'lak miqdori ko'payadi",
+      "So'lak ajralishining kamayishi so'lakning tozalovchi va bufer funksiyasini susaytiradi",
+      "Dorilar so'lak pH ini oshiradi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 355,
+    "question": "Bemorga ovqatdan keyin bir bo'lak qattiq pishloq yeyish tavsiya qilinadi. Bu emal uchun nima uchun foydali?",
+    "options": [
+      "Pishloq tish toshini mexanik olib tashlaydi",
+      "Pishloq pH ni oshiradi, kalsiy va fosfat manbai bo'ladi, so'lak ajralishini rag'batlantiradi",
+      "Pishloqda yuqori konsentratsiyada ftor bor",
+      "Pishloq pellikula hosil bo'lishini to'xtatadi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 356,
+    "question": "Nima uchun uxlashdan oldin shirin ovqat tishlar uchun ayniqsa xavfli?",
+    "options": [
+      "Kechasi so'lak ajralishi keskin kamayadi va karash pH i uzoq vaqt past bo'lib qoladi",
+      "Kechasi emal o'z-o'zidan yumshaydi",
+      "Kechasi bakteriyalar ko'paymaydi",
+      "Uyquda so'lak ajralishi ko'payadi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 357,
+    "question": "Bemorda yuqori kesuv tishlar pastkilarini toj balandligining 2/3 qismigacha yopadi, pastki kesuv tishlar tanglay shilliq qavatini jarohatlaydi. Bu qanday tishlov?",
+    "options": [
+      "To'g'ri tishlov",
+      "Ochiq tishlov",
+      "Chuqur (jarohatlovchi) tishlov",
+      "Ortognatik tishlov"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 358,
+    "question": "Tishlar jipslashganda o'ng tomonda pastki yon tishlarning lunj do'mboqlari yuqoridagilarning lunj do'mboqlaridan tashqarida joylashgan. Bunday tishlov qanday ataladi?",
+    "options": [
+      "Kesishgan tishlov",
+      "Ochiq tishlov",
+      "Ortognatik tishlov",
+      "Chuqur tishlov"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 359,
+    "question": "Pastki jag' o'ngga yon harakat qilganda faqat ishchi tomonning qoziq tishlari tegadi, qolgan tishlar ajralgan. Okklyuziyaning bunday turi qanday ataladi?",
+    "options": [
+      "Guruhli funksiya",
+      "Qoziq tish yo'naltiruvchisi (qoziq tish himoyasi)",
+      "Oldingi okklyuziya",
+      "Muvozanatlashgan okklyuziya"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 360,
+    "question": "\"To'rt qo'lda\" ishlaganda assistent shifokordan biroz balandroq o'tiradi. Nima uchun?",
+    "options": [
+      "Ishchi maydonni yaxshiroq ko'rish uchun",
+      "Bemorga xalaqit bermaslik uchun",
+      "Turish oson bo'lishi uchun",
+      "Shifokor ishini nazorat qilish uchun"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 361,
+    "question": "Shifokor 26-tishni davolamoqda va uning distal yuzasini ko'rmayapti. Qanday yo'l tutish to'g'ri?",
+    "options": [
+      "Ko'zgu orqali bilvosita ko'rishdan foydalanish va bemor boshining holatini o'zgartirish",
+      "Engashib, belni bukish",
+      "Bemordan tik o'tirishni so'rash",
+      "Ko'rmasdan, paypaslab ishlash"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 362,
+    "question": "Har bir bemordan keyin uchlikning suv liniyalarini 20–30 soniya yuvish tavsiya etiladi. Nima uchun?",
+    "options": [
+      "Suv bosimini tekshirish uchun",
+      "Uchlikni sovutish uchun",
+      "Teskari so'rilishda liniyalarga tushgan mikroorganizmlarni chiqarib yuborish uchun",
+      "Podshipniklarni moylash uchun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 363,
+    "question": "Ko'rik paytida stomatologik ko'zgu terlaydi. Buning oldini qanday olish mumkin?",
+    "options": [
+      "Ko'zguni zond bilan almashtirish",
+      "Bemordan nafas olmaslikni so'rash",
+      "Ko'zguni isitish yoki lunj shilliq qavatiga tegizish, terlashga qarshi vositadan foydalanish",
+      "Har nafasdan keyin ko'zguni quruq paxta bilan artish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 364,
+    "question": "Talaba pinset bilan 41-tishning qimirlashini aniqlamoqda: tish faqat vestibulo-oral yo'nalishda 1 mm dan oshmagan holda siljiydi. Bu qimirlashning qaysi darajasi?",
+    "options": [
+      "II daraja",
+      "I daraja",
+      "III daraja",
+      "Fiziologik qimirlash"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 365,
+    "question": "Talabaga o'rtacha (standart) donadorlikdagi olmosli bor kerak. Uning dumi qaysi rang bilan belgilangan?",
+    "options": [
+      "Yashil",
+      "Ko'k",
+      "Sariq",
+      "Qizil"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 366,
+    "question": "Talabaga ildiz kanali og'zini mashina usulida kengaytirish kerak. Buning uchun qaysi asbob mo'ljallangan?",
+    "options": [
+      "Pulpa ekstraktori",
+      "Gates-Glidden bori",
+      "Sharsimon bor",
+      "Spreder"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 367,
+    "question": "Jarrohga toji saqlangan pastki molyarni olish kerak. Qaysi ombirni tanlash kerak?",
+    "options": [
+      "To'g'ri ombir",
+      "Yonoqchalarida tikanlari bor tumshuqsimon ombir",
+      "Yuqori molyarlar uchun S-simon ombir",
+      "Nayzasimon ildiz ombiri"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 368,
+    "question": "Tish texnigiga alginat qolip bo'yicha gips model olish kerak. Gips nimada qoriladi?",
+    "options": [
+      "Metall qoshiqda barmoq bilan",
+      "Rezina kolbada shpatel bilan",
+      "Shisha idishda zond bilan",
+      "Avtoklavda"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 369,
+    "question": "Assistent ishlatilgan asboblarni oldindan tozalamasdan quruq issiqlik shkafida sterilizatsiya qilmoqchi. Uning harakatini qanday baholash kerak?",
+    "options": [
+      "Xato: sterilizatsiyadan oldingi tozalashsiz sterilizatsiya ishonchsiz",
+      "Asboblar po'latdan bo'lsa, to'g'ri",
+      "Faqat plastik asboblar uchun xato",
+      "To'g'ri: yuqori harorat hammasini yo'q qiladi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 370,
+    "question": "Sterilizatsiyadan oldingi tozalashdan keyin asbobdagi azopiram sinamasi binafsha rang berdi. Bu nimani bildiradi?",
+    "options": [
+      "Qon izlari qolgan; tozalashni takrorlash kerak",
+      "Asbob hisobdan chiqarilishi kerak",
+      "Yuvuvchi vosita izlari qolgan",
+      "Asbob steril"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 371,
+    "question": "Bemor gepatit B bilan og'rishini aytdi. Infeksion xavfsizlik taktikasi qanday o'zgaradi?",
+    "options": [
+      "Faqat uning asboblarini sterilizatsiya qilish kerak",
+      "Bemorni poliklinikada qabul qilib bo'lmaydi",
+      "Boshqa choralarsiz ikki juft qo'lqop yetarli",
+      "Xuddi shu standart choralar qo'llaniladi, chunki har bir bemor potensial yuqumli hisoblanadi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 372,
+    "question": "Shifokor tibbiy kartaga faqat \"36-tish davolandi\" deb yozdi. Xato nimada?",
+    "options": [
+      "Yozuv to'liq emas: tashxis, o'tkazilgan davolash, materiallar va tavsiyalar ko'rsatilishi kerak",
+      "Tish raqami so'z bilan yozilishi kerak",
+      "Xato yo'q",
+      "Yozuvni hamshira yuritishi kerak"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 373,
+    "question": "Chet ellik bemor shifokor tilini yaxshi tushunmaydi. Xabardor qilingan rozilikni qanday to'g'ri olish kerak?",
+    "options": [
+      "Tushuntirishsiz imzolashni so'rash",
+      "Bemor o'rniga hamrohidan rozilik olish",
+      "Tarjimon yordamida, bemor ma'lumotni tushunganiga ishonch hosil qilib",
+      "Imo-ishora bilan cheklanish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 374,
+    "question": "Streptococcus mutans ning qaysi xususiyati uni past pH da ayniqsa kariesogen qiladi?",
+    "options": [
+      "Xivchinlar hisobiga harakatchanlik",
+      "Spora hosil qilish qobiliyati",
+      "Kislota hosil qilish va kislotaga chidamlilik (aciduriya)",
+      "Kislorodga ehtiyoj"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 375,
+    "question": "Nima uchun fissura kariesi tish chiqqandan keyingi dastlabki yillarda ko'proq rivojlanadi?",
+    "options": [
+      "Yoshlikda karash bo'lmaydi",
+      "Yosh tish emali eng qalin",
+      "Emal hali yetilishni (ikkilamchi mineralizatsiyani) tugatmagan",
+      "Bolalar so'lagi doim kislotali"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 376,
+    "question": "58 yoshli chekuvchi bemor kariesni davolash uchun keldi. Ko'rikda shifokor tilning yon yuzasida bemorning so'zlariga ko'ra bir oy atrofida bitmayotgan og'riqsiz yarani aniqladi. Stomatolog qanday yo'l tutishi kerak?",
+    "options": [
+      "Malham buyurib, bir yil davomida kuzatish",
+      "Bemorga topilma haqida aytib, uni tegishli mutaxassisga yo'naltirish",
+      "Bemor faqat kariesdan shikoyat qilgani uchun yarani muhokama qilmaslik",
+      "Topilma haqida faqat bemorning qarindoshlariga xabar berish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 377,
+    "question": "Klinikaga bemorning ish beruvchisi qo'ng'iroq qilib, xodimining tashxisi va qanday davolanganini aytishni so'ramoqda. Bemor bunga roziligini bermagan. Qanday javob berish kerak?",
+    "options": [
+      "Hammasini aytish, chunki ish beruvchi sug'urtani to'laydi",
+      "Tibbiy kartaning nusxasini elektron pochta orqali yuborish",
+      "Rad etish, chunki ma'lumotlar shifokorlik sirini tashkil etadi",
+      "Tashxisni aytib, davolash haqida gapirmaslik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 378,
+    "question": "Tanishi 1-kurs stomatologiya fakulteti talabasidan «allaqachon stomatologlikka o'qiyotgani» uchun uyida «shunchaki plomba qo'yib berishni» so'ramoqda. Qaysi qaror kasbiy mas'uliyatga mos keladi?",
+    "options": [
+      "Faqat vaqtinchalik plomba materialidan foydalanib rozi bo'lish",
+      "Rad etish: faqat klinikada o'qituvchi nazorati ostida davolash mumkin",
+      "Agar tanishida og'riq bo'lmasa, rozi bo'lish",
+      "Tanishidan yozma tilxat olgandan keyin rozi bo'lish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 379,
+    "question": "Stomatolog vazifalari haqida nutq tayyorlayotib, talaba JSST ning dunyoda og'iz bo'shlig'i salomatligi holati haqidagi ma'ruzasidan (2022) iqtibos keltirmoqda. Unda qaysi kasallik dunyodagi eng keng tarqalgan salomatlik holati deb atalgan?",
+    "options": [
+      "Kattalarda tishlarning to'liq yo'qolishi",
+      "Doimiy tishlarning davolanmagan kariesi",
+      "Kattalarda og'ir parodontit",
+      "Lab va og'iz bo'shlig'i saratoni"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 380,
+    "question": "Davolashni boshlashdan oldin shifokor bemorga tashxis, davolash variantlari, ularning xavflari, narxi va rad etish oqibatlari haqida gapirib berdi, shundan so'ng bemor ixtiyoriy ravishda rozilik imzoladi. Qaysi axloqiy-huquqiy tamoyil amalga oshirildi?",
+    "options": [
+      "Paternalistik munosabatlar modeli",
+      "Xabardor qilingan ixtiyoriy rozilik",
+      "Shifokorlar kollegialligi tamoyili",
+      "Shifokorlik sirini saqlash"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 381,
+    "question": "1846-yilda Massachusets kasalxonasida stomatolog jarrohlik operatsiyasida umumiy og'riqsizlantirishni ommaviy namoyish qildi. Bu kim edi va u qaysi vositani qo'llagan?",
+    "options": [
+      "Maykl Buonokore, kokain",
+      "Pyer Foshar, xloroform",
+      "Uilyam Morton, efir",
+      "Xoras Uells, azot oksidi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 382,
+    "question": "Deyarli barcha zamonaviy kompozitlar Bis-GMA monomerini o'z ichiga oladi. Talaba 1960-yillar boshida kompozit materiallar asosini yaratgan ushbu monomer muallifini ko'rsatishi kerak. Bu kim?",
+    "options": [
+      "Maykl Buonokore",
+      "Alan Uilson",
+      "Nobuo Nakabayasi",
+      "Rafael Bouen"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 383,
+    "question": "Ftor ajratadigan va emal hamda dentin bilan kimyoviy bog'lanadigan material 1970-yillar boshida Buyuk Britaniyada ishlab chiqilgan. Gap qaysi material va qaysi mualliflar haqida bormoqda?",
+    "options": [
+      "Mis miqdori yuqori amalgama — P. Foshar",
+      "Polikarboksilat sement — G.V. Blek",
+      "Shisha-ionomer sement — A. Uilson va B. Kent",
+      "Bis-GMA asosidagi kompozit — R. Bouen"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 384,
+    "question": "Talabalar guruhi stomatologik ta'limning shakllanishi haqida taqdimot tayyorlamoqda. 1840-yilda ochilgan qaysi o'quv yurti dunyodagi birinchi stomatologik kollej hisoblanadi?",
+    "options": [
+      "Parij tibbiyot akademiyasi (Fransiya)",
+      "Vena universiteti (Avstriya)",
+      "Baltimor tish jarrohligi kolleji (AQSh)",
+      "Edinburg universiteti (Shotlandiya)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 385,
+    "question": "1930–1940-yillarda amerikalik tadqiqotchi ichimlik suvidagi ftorid konsentratsiyasining «dog'li emal» va karies tarqalganligi bilan bog'liqligini o'rgandi, bu suvni ftorlashning asosi bo'ldi. Bu olim kim?",
+    "options": [
+      "G.V. Blek",
+      "E. Engl",
+      "V.D. Miller",
+      "X. Trendli Din"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 386,
+    "question": "Onasi 4 yoshli bolani sut tishlarining ko'plab karioz zararlanishlari bilan olib keldi; bola qo'rqadi va yig'laydi. Bemorni qaysi yo'nalish mutaxassisiga yo'naltirish maqsadga muvofiq?",
+    "options": [
+      "Ortodontga",
+      "Bolalar stomatologiga",
+      "Ortoped-stomatologga",
+      "Parodontologga"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 387,
+    "question": "45 yoshli bemor milk qonashi va tishlarning qimirlashidan shikoyat qilmoqda; zondlashda cho'ntaklar chuqurligi 5–6 mm, rentgenogrammada alveolyar suyakning kamayishi. Bunday bemorlar bilan qaysi yo'nalish mutaxassisi shug'ullanadi?",
+    "options": [
+      "Parodontolog",
+      "Bolalar stomatologi",
+      "Ortodont",
+      "Endodontist"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 388,
+    "question": "72 yoshli bemor ayol ikkala jag'dagi tishlarini butunlay yo'qotgan va chaynash hamda tashqi ko'rinishni tiklashni xohlaydi. To'liq olinadigan protezlarni qaysi yo'nalish mutaxassisi rejalashtiradi va tayyorlaydi?",
+    "options": [
+      "Bolalar stomatologi",
+      "Parodontolog",
+      "Ortoped-stomatolog",
+      "Terapevt-stomatolog"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 389,
+    "question": "Stomatolog bitiruvchi butun tuman maktablari uchun kariesning oldini olish dasturini ishlab chiqishda qatnashmoqda: karies tarqalganligini baholaydi va ftorlash hamda gigiyenaga o'rgatishni rejalashtiradi. U stomatologiyaning qaysi yo'nalishini ifodalaydi?",
+    "options": [
+      "Kommunal stomatologiya",
+      "Yuz-jag' jarrohligi",
+      "Estetik stomatologiya",
+      "Endodontiya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 390,
+    "question": "Yosh stomatolog yangi adgeziv tizimni tanlamoqda: firma vakili uni «bozordagi eng yaxshisi» deb ishontirmoqda. Dalillarga asoslangan stomatologiya va uzluksiz kasbiy rivojlanish nuqtai nazaridan u birinchi navbatda nimaga tayanishi kerak?",
+    "options": [
+      "Ijtimoiy tarmoqlardagi bemorlar sharhlariga",
+      "Reklama materiallari va ishlab chiqaruvchi vakilining fikriga",
+      "Tajriba bilan birga tizimli sharhlar va klinik tadqiqotlar ma'lumotlariga",
+      "Materialning narxi va yetkazib berish tezligiga"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 391,
+    "question": "Og'iz bo'shlig'i modelida talaba og'iz tubida til yuganchasining ikki tomonida joylashgan, yirik so'lak bezlarining chiqaruv yo'llari ochiladigan do'ngliklarni ko'rsatishi kerak. Bu tuzilmalar qanday ataladi va bu yerda qaysi bezlarning yo'llari ochiladi?",
+    "options": [
+      "Kurak tish so'rg'ichi — quloq oldi bezlarining yo'llari",
+      "Novsimon so'rg'ichlar — tilning kichik bezlari yo'llari",
+      "Til osti so'rg'ichlari — jag' osti va til osti bezlarining yo'llari",
+      "Quloq oldi yo'li so'rg'ichi — jag' osti bezlarining yo'llari"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 392,
+    "question": "Anesteziyani o'rganishga tayyorlanib, talaba yuqori jag' modelida mo'ljal — markaziy kurak tishlar orqasida o'rta chiziq bo'ylab shilliq qavat do'ngligini qidirmoqda. Bu mo'ljal qanday ataladi?",
+    "options": [
+      "Tanglay burmalari",
+      "Til osti so'rg'ichi",
+      "Tanglay choki",
+      "Kurak tish so'rg'ichi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 393,
+    "question": "Tishlar jipslashgan holatda talaba tashqi tomondan lablar va lunjlar, ichki tomondan tishlar va alveolyar o'simtalar bilan chegaralangan bo'shliqqa paxta valigini kiritmoqda. Og'iz bo'shlig'ining bu qismi qanday ataladi?",
+    "options": [
+      "Til osti sohasi",
+      "Xususiy og'iz bo'shlig'i",
+      "Bo'g'iz (zev)",
+      "Og'iz bo'shlig'i dahlizi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 394,
+    "question": "Til modelida talaba til tanasi va ildizi chegarasida V-simon joylashgan va egatcha bilan o'ralgan 7–12 ta yirik so'rg'ichlarni ko'rmoqda. Ular qanday ataladi?",
+    "options": [
+      "Novsimon so'rg'ichlar",
+      "Bargsimon so'rg'ichlar",
+      "Ipsimon so'rg'ichlar",
+      "Qo'ziqorinsimon so'rg'ichlar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 395,
+    "question": "Bemorning milkini ko'rikdan o'tkazishda talaba erkin milk va shilliq-milk birikmasi orasidagi och-pushti, qimirlamaydigan, suyak bilan zich birikkan shilliq qavat zonasini ajratadi. Bu zona qanday ataladi?",
+    "options": [
+      "Alveolyar shilliq qavat",
+      "Birikkan milk",
+      "Tishlararo so'rg'ich",
+      "Erkin (marginal) milk"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 396,
+    "question": "Sut tishining shlifida talaba emal va dentinda tug'ilishdan oldin va keyin shakllangan to'qimalarni ajratib turuvchi bitta yaqqol inkrement chiziqni ko'rmoqda. U qanday ataladi?",
+    "options": [
+      "Gunter–Shreger chiziqlari",
+      "Sement-emal birikmasi chizig'i",
+      "Emal tutamlari",
+      "Neonatal chiziq"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 397,
+    "question": "Milk retsessiyasi bo'lgan bemorda ochilib qolgan bo'yin dentini havo oqimiga keskin qisqa muddatli og'riq bilan javob beradi. Dentin tuzilishiga asoslangan qaysi nazariya bu mexanizmni tushuntiradi?",
+    "options": [
+      "Kimyoviy-parazitar nazariya — bakterial kislotalar ta'siri",
+      "Emal prizmalarining bevosita innervatsiyasi nazariyasi",
+      "Lakunalardagi sementotsitlarning ta'sirlanishi nazariyasi",
+      "Gidrodinamik nazariya — dentin naychalarida suyuqlikning harakati"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 398,
+    "question": "Bemor 11-tishdagi emal sinig'i suyak bitganidek nima uchun o'z-o'zidan tiklanmasligini so'ramoqda. Qaysi gistologik tushuntirish to'g'ri?",
+    "options": [
+      "Ameloblastlar tish chiqqandan keyin yo'qoladi",
+      "Emalda ko'p hujayralar bor, lekin ular bo'linmaydi",
+      "Emal tiklanadi, lekin faqat 10 yil davomida",
+      "Sinish paytida emal odontoblastlari buziladi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 399,
+    "question": "Sekin rivojlanayotgan kariesli tish shlifida zararlanish o'chog'i ostida pulpa tomonida naychalarning noto'g'ri, qisman yo'q yo'nalishiga ega mahalliy dentin qatlami ko'rinadi. Bu dentin qanday ataladi?",
+    "options": [
+      "Plashsimon dentin",
+      "Birlamchi dentin",
+      "Interglobulyar dentin",
+      "Uchlamchi (reparativ) dentin"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 400,
+    "question": "Ildiz shlifining apikal uchdan bir qismida talaba ildizni qoplagan, lakunalarida o'simtali hujayralar joylashgan to'qimani ko'rmoqda, bo'yin uchdan bir qismida esa xuddi shu to'qima hujayralarga ega emas. Apikal uchdan bir qismdagi to'qima qaysi?",
+    "options": [
+      "Alveolyar suyak",
+      "Hujayrasiz sement",
+      "Ikkilamchi dentin",
+      "Hujayrali sement"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 401,
+    "question": "Tish qatoridagi eng uzun ildizli va bitta o'tkir do'mboqchali tojga ega bo'lgan bir ildizli doimiy tish yuqori jag'ning chap tomonida joylashgan. Bu tish FDI tizimida qanday yoziladi?",
+    "options": [
+      "13",
+      "22",
+      "33",
+      "23"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 402,
+    "question": "Medial va distal burchaklari deyarli bir xil bo'lgan simmetrik tor iskanasimon tojli eng kichik doimiy tish pastki jag'ning o'ng tomonida joylashgan. Uni FDI bo'yicha qanday yozish kerak?",
+    "options": [
+      "42",
+      "11",
+      "41",
+      "31"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 403,
+    "question": "Pastki jag' chap tomonidagi doimiy tish bitta ildiz, yirik o'tkir lunj do'mboqchasi va kichik, deyarli funksiyasiz til do'mboqchasiga ega. Bu tish FDI tizimida qanday yoziladi?",
+    "options": [
+      "44",
+      "34",
+      "24",
+      "35"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 404,
+    "question": "3 yoshli bolada yiqilgandan so'ng yuqori jag' o'ng tomonidagi sut tishlari qatoridagi markaziy kurak tish singan. Shikastlangan tishni kartada FDI tizimi bo'yicha qanday to'g'ri yozish kerak?",
+    "options": [
+      "81",
+      "11",
+      "51",
+      "61"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 405,
+    "question": "Talabaga olib tashlangan kurak tish berilib, tojning qaysi burchagi o'tkirroq, vestibulyar yuzaning eng katta qavariqligi qayerda va ildiz qayerga og'ganini baholab, uning tegishliligini aniqlash so'raldi. Bu belgilar nimani aniqlashga imkon beradi?",
+    "options": [
+      "Tishdagi ildiz kanallari sonini",
+      "Tishning sut yoki doimiy tishlar qatoriga tegishliligini",
+      "Tish olib tashlangan paytdagi bemor yoshini",
+      "Tishning jag'ning o'ng yoki chap tomoniga tegishliligini"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 406,
+    "question": "Bemor muntazam ravishda ftorli pastadan foydalanadi va karash pH ko'rsatkichi tushganda uning emali kamroq eriydi. Bu ta'sir birinchi navbatda qaysi mexanizm bilan izohlanadi?",
+    "options": [
+      "Orttirilgan pellikula hosil bo'lishining bostirilishi",
+      "Kritik pH ko'rsatkichi pastroq bo'lgan ftorapatitning hosil bo'lishi",
+      "Emal organik matriksi miqdorining oshishi",
+      "Yangi prizmalar hisobiga emal qalinligining oshishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 407,
+    "question": "15 yoshli bemorda gigiyena yaxshilangani va ftoridlar qo'llanilganidan so'ng 21-tishdagi bo'rsimon dog' 3 oydan keyin kamroq sezilarli bo'lib qoldi, yuzasi silliq. Bu o'zgarishni qaysi jarayon ta'minladi?",
+    "options": [
+      "Emal yuza osti qatlamining demineralizatsiyasi",
+      "Dog' ostida uchlamchi dentinning hosil bo'lishi",
+      "Kalsiy, fosfat va ftor ionlari hisobiga remineralizatsiya",
+      "Emalning ameloblastlar tomonidan regeneratsiyasi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 408,
+    "question": "Amaliy mashg'ulotda saxaroza eritmasi bilan chayqagandan so'ng talabaning karash pH ko'rsatkichi bir necha daqiqada tez pasaydi, so'ngra asta-sekin 30–60 daqiqa davomida dastlabki darajaga qaytdi. Ushbu dinamikaning grafik tasviri qanday ataladi?",
+    "options": [
+      "Stefan egri chizig'i",
+      "Engl egri chizig'i",
+      "Uilson egri chizig'i",
+      "Shpee egri chizig'i"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 409,
+    "question": "Tishlarni professional tozalashdan bir necha daqiqa o'tib emal yuzasida yana so'lak glikoproteinlaridan iborat bakteriyasiz yupqa tuzilmasiz parda hosil bo'ldi. Bu tuzilma qanday ataladi?",
+    "options": [
+      "Tish toshi",
+      "Tish karashi (bioplyonka)",
+      "Nasmit qobig'i",
+      "Orttirilgan pellikula"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 410,
+    "question": "Talaba so'lakning himoya omillari sxemasini tuzmoqda. So'lakning qaysi komponenti o'ziga xos immun himoyaga kiradi, bakteriyalarni agglyutinatsiya qiladi va ularning tish yuzasiga yopishishiga to'sqinlik qiladi?",
+    "options": [
+      "Sekretor immunoglobulin A",
+      "Mutsin (glikoprotein)",
+      "Bikarbonat bufer",
+      "So'lak alfa-amilazasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 411,
+    "question": "Diagnostik modellarda yuqori birinchi molyarning medial-lunj do'mboqchasi pastki birinchi molyarning lunj egatidan medialroq joylashgan; pastki tish qatori distal tomonga siljigan. Engl bo'yicha qaysi sinf?",
+    "options": [
+      "II sinf",
+      "I sinf",
+      "III sinf",
+      "Tishlarning zich joylashuvi bilan neytral nisbat"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 412,
+    "question": "16 yoshli bemorda pastki jag' oldinga chiqib turadi; modellarda yuqori birinchi molyarning medial-lunj do'mboqchasi pastki birinchi molyarning lunj egatidan distalroq joylashgan. Engl bo'yicha qaysi sinf?",
+    "options": [
+      "III sinf",
+      "II sinf, 1-kichik sinf",
+      "I sinf",
+      "II sinf, 2-kichik sinf"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 413,
+    "question": "Modellarda: birinchi molyarlarning distal nisbati, yuqori markaziy kurak tishlar orqaga og'gan (retruziya), yon kurak tishlar yelpig'ichsimon oldinga og'gan, chuqur kurak tish qoplanishi. Engl bo'yicha qaysi sinf va kichik sinf?",
+    "options": [
+      "I sinf",
+      "III sinf",
+      "II sinf, 2-kichik sinf",
+      "II sinf, 1-kichik sinf"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 414,
+    "question": "Bemorda markaziy okklyuziyada yuqori kurak tishlar pastkilarini toj balandligining taxminan 1/3 qismiga qoplaydi, pastki kurak tishlarning kesuvchi qirralari yuqorilarning tanglay yuzasiga tegib turadi, molyarlar I sinf nisbatida. Bu qanday tishlov?",
+    "options": [
+      "Ochiq tishlov",
+      "Ortognatik tishlov",
+      "Progenik tishlov",
+      "Chuqur tishlov"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 415,
+    "question": "Barmoq so'rish zararli odatiga ega 12 yoshli bemorda yon tishlar jipslashganda yuqori va pastki kurak tishlar orasida taxminan 3 mm vertikal tirqish qoladi. Tishlovning qaysi anomaliyasi kuzatilmoqda?",
+    "options": [
+      "Kesishgan tishlov",
+      "Ochiq tishlov",
+      "Ortognatik tishlov",
+      "Chuqur tishlov"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 416,
+    "question": "Talaba karioz bo'shliqni ochishda emalni tez va samarali olib tashlashi kerak. Qaysi uchlik va ish rejimini tanlash lozim?",
+    "options": [
+      "So'rish darajasi past bo'lgan so'rg'ich",
+      "Suv bilan sovutiladigan yuqori tezlikli turbina uchligi",
+      "Sovutishsiz burchakli pasaytiruvchi uchlik",
+      "Sovutishsiz to'g'ri past tezlikli uchlik"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 417,
+    "question": "36-tishning chuqur bo'shlig'ida pulpani ochmasdan, yaxshi taktil nazorat bilan yumshagan karioz dentinni olib tashlash kerak. Qaysi asboblar eng mos keladi?",
+    "options": [
+      "Plastmassa uchun frezali to'g'ri uchlik",
+      "Olmosli silindrsimon borli turbina uchligi",
+      "Parodontal uchlikli ultratovush skeyleri",
+      "Dumaloq borli past tezlikli burchakli uchlik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 418,
+    "question": "Bemorga olinadigan akril protez chetini og'iz bo'shlig'idan tashqarida tuzatish kerak. Bu ish uchun qaysi uchlik ishlatiladi?",
+    "options": [
+      "Burchakli oshiruvchi uchlik",
+      "Turbina uchligi",
+      "Endodontik uchlik",
+      "To'g'ri uchlik"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 419,
+    "question": "Talaba korpusdagi halqaning rangli belgisi bo'yicha burchakli uchlikni tanlamoqda. Qaysi rangdagi halqali uchlik pasaytiruvchi (reduktorli) hisoblanadi?",
+    "options": [
+      "Ko'k",
+      "Sariq",
+      "Qizil",
+      "Yashil"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 420,
+    "question": "Suv bilan sovutiladigan turbina uchligi bilan ishlashda ko'p miqdorda aerozol hosil bo'ladi. Assistent bajaradigan qaysi chora uning tarqalishini eng samarali kamaytiradi?",
+    "options": [
+      "Uchlikning suv bilan sovutishini o'chirish",
+      "Faqat past quvvatli so'lak so'rg'ichdan foydalanish",
+      "Yuqori hajmli aspirator (changyutgich) dan foydalanish",
+      "Smena tugagandan keyin xonani shamollatish"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 421,
+    "question": "Talaba birlamchi ko'rikda tishlar, plombalar va shilliq qavat holatini baholashi, shuningdek paxta sharchalarini olib o'tishi kerak. U qaysi minimal diagnostik asboblar to'plamini tayyorlashi lozim?",
+    "options": [
+      "Shpatel, shisha, pinset",
+      "Oyna, zond, pinset",
+      "Qisqich, elevator, kyuretaj qoshig'i",
+      "Ekskavator, silliqlagich, shtopfer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 422,
+    "question": "Parodontni epidemiologik tekshirish uchun uchida 0,5 mm diametrli sharchasi va 3,5 dan 5,5 mm gacha qora (rangli) zonasi bo'lgan zond ishlatiladi. Bu asbob qanday ataladi?",
+    "options": [
+      "O'tkir o'roqsimon zond",
+      "Kanallar uchun endodontik zond",
+      "Fissuralar uchun burchakli zond",
+      "JSST parodontal zondi (CPI)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 423,
+    "question": "Talaba oddiy stomatologik oynada tasvir «ikkilanib» va noaniq ko'rinishidan shikoyat qilmoqda. Bunga yo'l qo'ymaslik uchun qaysi oynani tanlash kerak?",
+    "options": [
+      "Qoplamasiz bir martalik plastik oyna",
+      "Old yuzasida aks ettiruvchi qoplamasi bo'lgan oyna",
+      "Orqa yuzasida aks ettiruvchi qatlami bo'lgan yassi oyna",
+      "Orqa qoplamali botiq kattalashtiruvchi oyna"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 424,
+    "question": "46-tish fissurasida bo'rsimon dog'ni aniqlab, talaba «tiqilib qolish»ni tekshirib, o'tkir zondni unga kuch bilan bosmoqda. Nima uchun zamonaviy qo'llanmalar (ICDAS) bunday usulni tavsiya etmaydi?",
+    "options": [
+      "O'tkir zond emal rangi va yaltiroqligini baholashga imkon bermaydi",
+      "Demineralizatsiyalangan yuzani buzishi va bakteriyalarni ko'chirishi mumkin",
+      "O'tkir zonddan molyarlarda foydalanish mumkin emas",
+      "Zondni fissuraga bosish pulpa nekroziga sabab bo'ladi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 425,
+    "question": "Bemorda 45-tish periodont to'qimalarining yallig'lanishiga shubha qilinmoqda. Oddiy asboblardan foydalangan holda talaba qaysi oddiy diagnostik usul bilan buni tekshirishi mumkin?",
+    "options": [
+      "Karashni indikator eritma bilan bo'yash",
+      "Emalni havo oqimi bilan quritish",
+      "Oyna yoki zond dastasi bilan perkussiya",
+      "Fissuralar tubini o'tkir zond bilan zondlash"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 426,
+    "question": "Talaba I sinf bo'shlig'iga amalgama porsiyasini kiritdi va ortiqcha simobni chiqarib, uni zich zichlashi kerak. Bu qaysi qo'l asbobi bilan bajariladi?",
+    "options": [
+      "Parodontal zond bilan",
+      "Shtopfer (amalgama kondensori) bilan",
+      "Emal boltachasi bilan",
+      "Qoshiqsimon ekskavator bilan"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 427,
+    "question": "V sinf bo'shlig'ini kompozit bilan plombalashda talaba materialni kiritib, uning yuzasini asbobga yopishmaydigan qilib modellashi kerak. Qaysi asbobni tanlash kerak?",
+    "options": [
+      "Emal pichog'i",
+      "Amalgama uchun kertikli shtopfer",
+      "Antiadgeziv qoplamali silliqlagich",
+      "O'tkir o'roqsimon zond"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 428,
+    "question": "25-tishdagi II sinf bo'shlig'i uchun talaba plombalash paytida yo'q medial devor va kontakt nuqtasini tiklashi kerak. Qaysi moslama zarur?",
+    "options": [
+      "Matritsa va matritsa ushlagich",
+      "Premolyarlar uchun kofferdam klammeri",
+      "So'lak so'rg'ich",
+      "Retraksion ip"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 429,
+    "question": "Ildiz kanalida ishlaganda talaba ishchi uzunlikni 21 mm deb belgiladi. Har bir keyingi fayl aynan shu chuqurlikka kiritilishini qanday ta'minlash mumkin?",
+    "options": [
+      "Faylni kuchli qarshilik sezilgunga qadar kiritish",
+      "Faylni bemorda og'riq paydo bo'lgunga qadar kiritish",
+      "Fayl dastasining rangiga qarab mo'ljal olish",
+      "Har bir faylga 21 mm da silikon stop o'rnatish"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 430,
+    "question": "Kanalni lateral kondensatsiya usulida plombalashda talaba asosiy guttapercha shtiftini kiritdi va endi qo'shimcha shtiftlar uchun joy bo'shatib, uni devorga bosishi kerak. Qaysi asbob kerak?",
+    "options": [
+      "Spreder",
+      "Pulpoekstraktor",
+      "H-fayl",
+      "Rimer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 431,
+    "question": "Bemorda 15-tish sohasida milk darajasigacha yemirilgan ildiz qolgan. Yuqori jag' tishlari ildizlarini olib tashlash uchun qaysi qisqichlar mo'ljallangan?",
+    "options": [
+      "Nayzasimon (bayonet) qisqichlar",
+      "Jag'lari to'g'ri burchak ostidagi tumshuqsimon qisqichlar",
+      "Jag'ida tikani bo'lgan S-simon qisqichlar",
+      "Tekislik bo'yicha egilgan tumshuqsimon qisqichlar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 432,
+    "question": "36-tish ildizini olib tashlashdan oldin jarroh asbobning ishchi qismini ildiz va suyak orasiga kiritib, ildizni katak devorlaridan ajratishi va uni bo'shashtirishi kerak. Qaysi asbob ishlatiladi?",
+    "options": [
+      "Igna ushlagich",
+      "To'g'ri elevator",
+      "Raspator",
+      "Kyuretaj qoshig'i"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 433,
+    "question": "Tish sug'urilgandan so'ng rentgenogrammada katak cho'qqisi sohasida granulyatsion to'qima ko'rinadi. Jarroh uni katakdan qaysi asbob bilan olib tashlaydi?",
+    "options": [
+      "To'g'ri elevator bilan",
+      "Bayonet qisqichlar bilan",
+      "Kyuretaj qoshig'i bilan",
+      "Tojlar uchun qaychi bilan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 434,
+    "question": "Ortopedik qabulda bazisdagi mumli tishlov valigini modellash va moslash kerak. Mum bilan ishlash uchun alanga ustida qizdiriladigan qaysi asbob ishlatiladi?",
+    "options": [
+      "Gips pichog'i",
+      "Klammer qisqichlari",
+      "Sement qorish uchun shpatel",
+      "Tish texnik (mum) shpateli"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 435,
+    "question": "Talaba alginat qolip olish uchun standart qoshiq tanlamoqda. Alginat o'z-o'zidan metallga yopishmaydi. Qolip chiqarib olinayotganda ajralib ketmasligi uchun qaysi qoshiqni tanlash kerak?",
+    "options": [
+      "Mumdan tayyorlangan individual qoshiqni",
+      "Tish qatoridan kichikroq o'lchamdagi qoshiqni",
+      "Adgezivsiz silliq teshiksiz qoshiqni",
+      "Teshikli (yoki retension qirrali) qoshiqni"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 436,
+    "question": "Qabuldan so'ng assistent qon va sementning ko'rinib turgan izlari bo'lgan asboblarni boshqa bosqichlarni chetlab o'tib, darhol avtoklavga joylashtirdi. Uning harakatlarini qanday baholash kerak?",
+    "options": [
+      "Xato: bunday asboblar faqat qaynatish bilan sterillanadi",
+      "Agar sterilizatsiya sikli ikki baravar uzaytirilsa, to'g'ri",
+      "To'g'ri: avtoklav bir vaqtda tozalaydi va sterillaydi",
+      "Xato: avval dezinfeksiya va asboblarni tozalash majburiy"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 437,
+    "question": "Klinikada bug'li avtoklav ishining samaradorligini nazorat qilish uchun haftasiga bir marta mikroorganizmlar sporalari bo'lgan indikator qo'yiladi. Buning uchun qaysi turdagi spora hosil qiluvchi bakteriyalar ishlatiladi?",
+    "options": [
+      "Escherichia coli",
+      "Staphylococcus aureus",
+      "Streptococcus mutans",
+      "Geobacillus stearothermophilus"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 438,
+    "question": "Qo'lqoplarni yechgandan so'ng talaba qo'llarida ko'rinadigan ifloslanishlarni (qon izlarini) payqadi. Bu holatda qo'llarga gigiyenik ishlov berishning qaysi usuli to'g'ri?",
+    "options": [
+      "Qo'llarni quruq salfetka bilan artish",
+      "Qo'llarni suv va sovun bilan yuvib, so'ngra quritish",
+      "Yuvmasdan faqat spirtli antiseptik surtish",
+      "Qo'llarga ishlov bermasdan yangi juft qo'lqop kiyish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 439,
+    "question": "Qabuldan so'ng talaba birinchi navbatda ifloslangan qo'lqoplar bilan niqobni, so'ngra ko'zoynakni va faqat keyin qo'lqoplarni yechdi. Shaxsiy himoya vositalarining qaysi elementini birinchi bo'lib yechish kerak?",
+    "options": [
+      "Himoya ko'zoynagini",
+      "Niqobni",
+      "Qalpoqchani",
+      "Qo'lqoplarni"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 440,
+    "question": "Vaqtni tejash uchun talaba ikki bemor orasida qo'lqoplarni spirt bilan artdi va ularda ishni davom ettirdi. Bu harakatni qanday baholash kerak?",
+    "options": [
+      "Agar spirt bilan ishlov kamida bir daqiqa davom etgan bo'lsa, to'g'ri",
+      "Xato: qo'lqoplar bir martalik va har bir bemor uchun almashtiriladi",
+      "Xato: qo'lqoplarni suv va sovun bilan yuvish kerak edi",
+      "Agar qo'lqoplar nitrilli bo'lsa, to'g'ri"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 441,
+    "question": "Tibbiy kartani to'ldirishda bemor bir yil oldin anestetik ukolidan so'ng unda eshakemi va shish paydo bo'lganini aytdi. Bu ma'lumotni kartaning qaysi bo'limiga kiritish kerak?",
+    "options": [
+      "Og'iz bo'shlig'ining obyektiv holati",
+      "Hayot anamnezi (allergologik anamnez)",
+      "Shikoyatlar",
+      "Davolash kundaligi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 442,
+    "question": "Bemor aytmoqda: «Tish uch kun oldin sovuq suv ichganimdan keyin og'riy boshladi; avval og'riq tez o'tib ketardi, kecha esa kuchaydi». Bu ma'lumot kartaning qaysi bo'limiga tegishli?",
+    "options": [
+      "Hayot anamnezi",
+      "Kasallik anamnezi",
+      "Tashqi ko'rik",
+      "Davolash rejasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 443,
+    "question": "Batafsil tushuntirishdan so'ng bemor tavsiya etilgan tishni davolashdan bosh tortmoqda. Hujjatlashtirish va deontologiya nuqtai nazaridan shifokor qanday yo'l tutishi kerak?",
+    "options": [
+      "Tibbiy ko'rsatmalarga ko'ra zarur bo'lgani uchun davolashni o'tkazish",
+      "Bemorning qarindoshlarini taklif qilib, davolashni talab qilish",
+      "Bemor imzosi bilan yozma xabardor qilingan rad etishni rasmiylashtirish",
+      "Ortiqcha hujjat yaratmaslik uchun yozuv qilmaslik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 444,
+    "question": "10 yoshli bolaga kariesni davolash rejalashtirilgan; bola vakolatini tasdiqlovchi hujjatlari bo'lmagan buvisi bilan kelgan, onasi esa ishda. Aralashuvga xabardor qilingan rozilikni kim berishi kerak?",
+    "options": [
+      "Bolaning qonuniy vakili (ota-ona yoki vasiy)",
+      "Davolovchi shifokorning o'zi yakka tartibda",
+      "Bolaning o'zi, chunki unga 10 yosh to'lgan",
+      "Kuzatib kelgan istalgan katta yoshli qarindosh"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 445,
+    "question": "7 yoshli bola birinchi marta stomatologik qabulda va qo'rqmoqda. Shifokor avval asbobni oddiy so'zlar bilan ataydi, so'ngra uning ta'sirini barmoqda ko'rsatadi va faqat shundan keyin og'iz bo'shlig'ida qo'llaydi. Xulq-atvorni boshqarishning qaysi usuli qo'llanilmoqda?",
+    "options": [
+      "«Aytib ber — ko'rsat — bajar» (tell-show-do)",
+      "Tushuntirishsiz e'tiborni chalg'itish",
+      "Ovoz tonini ko'tarib «ovoz nazorati» usuli",
+      "Bolani jismoniy ushlab turish"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 446,
+    "question": "Karies etiologiyasi bo'yicha konspektda talaba 1890-yilgi nazariyani tasvirlaydi, unga ko'ra og'iz bo'shlig'i mikroorganizmlari uglevodlarni tishning mineral qismini eritadigan kislotalargacha bijg'itadi. Bu nazariya qanday ataladi va uning muallifi kim?",
+    "options": [
+      "M. Brennstryomning gidrodinamik nazariyasi",
+      "V.D. Millerning kimyoviy-parazitar nazariyasi",
+      "F. Marshning karash ekologik gipotezasi",
+      "G.V. Blekning trofik nazariyasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 447,
+    "question": "Bemorda shakarni tez-tez iste'mol qilganda bioplyonkada asta-sekin kislota hosil qiluvchi va kislotaga chidamli bakteriyalar boshqa turlarni siqib chiqarib ustunlik qiladi va muvozanat demineralizatsiya tomonga siljiydi. Qaysi zamonaviy konsepsiya bu mexanizmni tasvirlaydi?",
+    "options": [
+      "Fokal infeksiya nazariyasi",
+      "Tish karashining ekologik gipotezasi",
+      "Gidrodinamik nazariya",
+      "Bitta qo'zg'atuvchining o'ziga xoslik nazariyasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 448,
+    "question": "Emalning boshlang'ich kariesi (oq dog' bosqichi) shlifini qutblangan nurda o'rganishda talaba yuza zona, zararlanish tanasi, qorong'i va shaffof zonalarni ajratadi. Qaysi zonada minerallar yo'qotilishi eng ko'p?",
+    "options": [
+      "Zararlanish tanasida",
+      "Shaffof zonada",
+      "Yuza zonada",
+      "Qorong'i zonada"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 449,
+    "question": "Bir yil oldin gigiyenani sezilarli yaxshilagan va shirinlikni kamaytirgan 30 yoshli bemorda 36-tishda jigarrang, zondlashda qattiq, yaltiroq, karashsiz o'choq aniqlandi. Bu zararlanishning faolligini qanday baholash kerak?",
+    "options": [
+      "Oq dog' bosqichidagi faol karies",
+      "O'tkir tez rivojlanuvchi karies",
+      "To'xtagan (nofaol) karies",
+      "Yumshash bilan kechuvchi faol dentin kariesi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 450,
+    "question": "72 yoshli bemorda milkning yaqqol retsessiyasi va dori qabul qilish sababli og'iz qurishi bor. Unda yangi karioz zararlanishlarning qaysi joylashuvi ehtimoli eng yuqori?",
+    "options": [
+      "Qoziq tishlarning do'mboqlari",
+      "Ochilib qolgan ildiz yuzalari (sement kariesi)",
+      "Kurak tishlarning kesuvchi qirralari",
+      "Molyarlar chaynov yuzalarining fissuralari"
+    ],
+    "correct": 1
+  }
+]

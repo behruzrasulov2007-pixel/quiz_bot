@@ -1,0 +1,254 @@
+import json
+import os
+import random
+from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
+from telegram.ext import (
+    Application,
+    CallbackQueryHandler,
+    CommandHandler,
+    ContextTypes,
+    MessageHandler,
+    filters,
+)
+
+BOT_TOKEN = "9274113770:AAEDF8knSN86iFuFoaO7ttFGZBaTxamCbC0"
+ADMIN_ID = 8940279816
+CARD_NUMBER = "9860010110373403"
+PRICE_TEXT = "15990 so'm"
+
+TESTS_FILE = "tests.json"
+PAID_USERS_FILE = "paid_users.json"
+SESSION_SIZE = 35
+LETTERS = ["A", "B", "C", "D"]
+
+
+def load_json(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+TESTS = load_json(TESTS_FILE, [])
+PAID_USERS = set(load_json(PAID_USERS_FILE, []))
+
+
+def is_paid(user_id: int) -> bool:
+    return user_id == ADMIN_ID or user_id in PAID_USERS
+
+
+def payment_text() -> str:
+    return (
+        f"Testlardan foydalanish uchun to'lov qiling.\n\n"
+        f"Summa: {PRICE_TEXT}\n"
+        f"Karta (Click): {CARD_NUMBER}\n\n"
+        f"To'lovni amalga oshirgach, chekni (rasm yoki PDF fayl) shu yerga yuboring."
+    )
+
+
+async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    user_id = update.effective_user.id
+    if is_paid(user_id):
+        keyboard = InlineKeyboardMarkup([
+            [InlineKeyboardButton("Preclinical Restorative Dentistry 1", callback_data="subject:1")]
+        ])
+        await update.message.reply_text("Fanlarni tanlang:", reply_markup=keyboard)
+    else:
+        await update.message.reply_text(payment_text())
+
+
+async def handle_receipt(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    user = update.effective_user
+    if is_paid(user.id):
+        await update.message.reply_text("Sizda ruxsat bor. Testni boshlash uchun /start bosing.")
+        return
+
+    caption = (
+        f"Yangi to'lov cheki!\n"
+        f"Foydalanuvchi: {user.full_name}\n"
+        f"Username: @{user.username or 'yoq'}\n"
+        f"ID: {user.id}"
+    )
+    admin_kb = InlineKeyboardMarkup([
+        [
+            InlineKeyboardButton("✅ Tasdiqlash", callback_data=f"approve:{user.id}"),
+            InlineKeyboardButton("❌ Rad etish", callback_data=f"reject:{user.id}"),
+        ]
+    ])
+
+    await update.message.copy(chat_id=ADMIN_ID)
+    await context.bot.send_message(chat_id=ADMIN_ID, text=caption, reply_markup=admin_kb)
+    await update.message.reply_text("Chekingiz adminga yuborildi. Tasdiqlanishini kuting...")
+
+
+async def handle_admin_decision(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    query = update.callback_query
+    if query.from_user.id != ADMIN_ID:
+        await query.answer("Bu tugma faqat admin uchun.", show_alert=True)
+        return
+
+    action, target_id_str = query.data.split(":")
+    target_id = int(target_id_str)
+    base_text = query.message.text.split("\n\n✅")[0].split("\n\n❌")[0].split("\n\n🔒")[0]
+
+    if action == "approve":
+        PAID_USERS.add(target_id)
+        save_json(PAID_USERS_FILE, list(PAID_USERS))
+        await query.answer("Tasdiqlandi!")
+
+        revoke_kb = InlineKeyboardMarkup([
+            [InlineKeyboardButton("🔒 Ruxsatni yopish (To'lovga qaytarish)", callback_data=f"revoke:{target_id}")]
+        ])
+        await query.edit_message_text(f"{base_text}\n\n✅ TASDIQLANDI", reply_markup=revoke_kb)
+
+        kb = InlineKeyboardMarkup([
+            [InlineKeyboardButton("Preclinical Restorative Dentistry 1", callback_data="subject:1")]
+        ])
+        await context.bot.send_message(
+            chat_id=target_id,
+            text="✅ To'lovingiz tasdiqlandi! Endi testlarni yechishingiz mumkin.\n\nFanlarni tanlang:",
+            reply_markup=kb
+        )
+
+    elif action == "revoke":
+        PAID_USERS.discard(target_id)
+        save_json(PAID_USERS_FILE, list(PAID_USERS))
+        await query.answer("Ruxsat yopildi! Foydalanuvchi to'lov paneliga qaytarildi.")
+        await query.edit_message_text(f"{base_text}\n\n🔒 RUXSAT YOPILDI (To'lovga qaytarildi)")
+
+        await context.bot.send_message(
+            chat_id=target_id,
+            text=f"⏳ Foydalanish muddatingiz tugadi.\n\n{payment_text()}"
+        )
+
+    else:
+        PAID_USERS.discard(target_id)
+        save_json(PAID_USERS_FILE, list(PAID_USERS))
+        await query.answer("Rad etildi!")
+        await query.edit_message_text(f"{base_text}\n\n❌ RAD ETILDI")
+        await context.bot.send_message(
+            chat_id=target_id,
+            text="❌ Chekingiz rad etildi. Iltimos, to'g'ri chekni qayta yuboring."
+        )
+
+
+async def handle_subject(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    query = update.callback_query
+    if not is_paid(query.from_user.id):
+        await query.answer("Ruxsatingiz tugagan. Avval to'lov qiling.", show_alert=True)
+        await query.message.reply_text(payment_text())
+        return
+
+    await query.answer()
+    count = min(SESSION_SIZE, len(TESTS))
+    context.user_data["order"] = random.sample(range(len(TESTS)), count)
+    context.user_data["score"] = 0
+    await send_question(query.message.chat_id, context, 0, query.message.message_id)
+
+
+async def send_question(chat_id: int, context: ContextTypes.DEFAULT_TYPE, pos: int, message_id=None):
+    order = context.user_data.get("order", [])
+    if pos >= len(order):
+        score = context.user_data.get("score", 0)
+        restart_btn = InlineKeyboardMarkup([
+            [InlineKeyboardButton("Fanlarni tanlash", callback_data="subject:1")]
+        ])
+        await context.bot.send_message(
+            chat_id=chat_id,
+            text=f"Test yakunlandi!\nNatija: {score} / {len(order)}\n\nQayta boshlash uchun /start bosing.",
+            reply_markup=restart_btn
+        )
+        return
+
+    q = TESTS[order[pos]]
+    options_text = "\n".join(f"{LETTERS[i]}) {opt}" for i, opt in enumerate(q["options"]))
+    text = f"Savol {pos + 1} / {len(order)}:\n\n{q['question']}\n\n{options_text}"
+
+    markup = InlineKeyboardMarkup([
+        [
+            InlineKeyboardButton("A", callback_data=f"ans:{pos}:0"),
+            InlineKeyboardButton("B", callback_data=f"ans:{pos}:1"),
+        ],
+        [
+            InlineKeyboardButton("C", callback_data=f"ans:{pos}:2"),
+            InlineKeyboardButton("D", callback_data=f"ans:{pos}:3"),
+        ],
+    ])
+
+    if message_id:
+        await context.bot.edit_message_text(chat_id=chat_id, message_id=message_id, text=text, reply_markup=markup)
+    else:
+        await context.bot.send_message(chat_id=chat_id, text=text, reply_markup=markup)
+
+
+async def handle_answer(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    query = update.callback_query
+    if not is_paid(query.from_user.id):
+        await query.answer("Ruxsatingiz tugagan. Avval to'lov qiling.", show_alert=True)
+        await query.message.reply_text(payment_text())
+        return
+
+    _, pos_str, chosen_str = query.data.split(":")
+    pos, chosen = int(pos_str), int(chosen_str)
+
+    order = context.user_data.get("order", [])
+    if pos >= len(order):
+        await query.answer("Yangi test boshlash uchun /start bosing.")
+        return
+
+    q = TESTS[order[pos]]
+    correct = q["correct"]
+
+    if chosen == correct:
+        context.user_data["score"] = context.user_data.get("score", 0) + 1
+        await query.answer("To'g'ri javob!", show_alert=False)
+        status = f"To'g'ri! ({LETTERS[correct]}) {q['options'][correct]}"
+    else:
+        await query.answer("Noto'g'ri javob!", show_alert=False)
+        status = (
+            f"Noto'g'ri.\n"
+            f"Sizning javobingiz: {LETTERS[chosen]}) {q['options'][chosen]}\n"
+            f"To'g'ri javob: {LETTERS[correct]}) {q['options'][correct]}"
+        )
+
+    options_text = "\n".join(f"{LETTERS[i]}) {opt}" for i, opt in enumerate(q["options"]))
+    next_btn = InlineKeyboardMarkup([
+        [InlineKeyboardButton("Keyingi savol ->", callback_data=f"next:{pos + 1}")]
+    ])
+    await query.edit_message_text(
+        f"Savol {pos + 1} / {len(order)}:\n\n{q['question']}\n\n{options_text}\n\n{status}",
+        reply_markup=next_btn
+    )
+
+
+async def handle_next(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    query = update.callback_query
+    if not is_paid(query.from_user.id):
+        await query.answer("Ruxsatingiz tugagan. Avval to'lov qiling.", show_alert=True)
+        await query.message.reply_text(payment_text())
+        return
+
+    await query.answer()
+    next_pos = int(query.data.split(":")[1])
+    await send_question(query.message.chat_id, context, next_pos, query.message.message_id)
+
+
+def main():
+    app = Application.builder().token(BOT_TOKEN).build()
+    app.add_handler(CommandHandler("start", start))
+    app.add_handler(MessageHandler(filters.PHOTO | filters.Document.PDF, handle_receipt))
+    app.add_handler(CallbackQueryHandler(handle_admin_decision, pattern=r"^(approve|reject|revoke):"))
+    app.add_handler(CallbackQueryHandler(handle_subject, pattern=r"^subject:"))
+    app.add_handler(CallbackQueryHandler(handle_answer, pattern=r"^ans:"))
+    app.add_handler(CallbackQueryHandler(handle_next, pattern=r"^next:"))
+    print("Payment bot ishga tushdi...")
+    app.run_polling()
+
+
+if __name__ == "__main__":
+    main()
